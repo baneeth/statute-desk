@@ -1,0 +1,101 @@
+[
+  {
+    "id": "OFF_05",
+    "model": "qwen2.5-legal",
+    "question": "What is the limitation period for filing a suit for breach of contract under the Limitation Act?",
+    "retrieved": [
+      {
+        "id": 2029,
+        "act": "IT Act",
+        "section": "60"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2031,
+        "act": "IT Act",
+        "section": "62"
+      },
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 2095,
+        "act": "DPDP Rules",
+        "section": "7"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2123,
+        "act": "IT Rules",
+        "section": "4"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\"]",
+      "[\"P1\"]"
+    ],
+    "rendered_answers": [
+      "",
+      ""
+    ],
+    "citation_checks": [
+      {
+        "valid": false,
+        "errors": [
+          "Invalid passage selection: The question expressly asks about Limitation Act, which is not loaded as a document. Do not substitute a similar provision from another Act; return NOT_SUPPORTED. Return a JSON array of supplied passage IDs, or NOT_SUPPORTED."
+        ],
+        "citations": []
+      },
+      {
+        "valid": false,
+        "errors": [
+          "Invalid passage selection: The question expressly asks about Limitation Act, which is not loaded as a document. Do not substitute a similar provision from another Act; return NOT_SUPPORTED. Return a JSON array of supplied passage IDs, or NOT_SUPPORTED."
+        ],
+        "citations": []
+      }
+    ],
+    "status": "refused",
+    "prompt_tokens": 2971,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "context_sections": [
+      "[IT Act s.60]",
+      "[IT Act s.72A]",
+      "[IT Act s.62]",
+      "[IT Act s.72]",
+      "[DPDP Act s.33]",
+      "[DPDP Act Schedule]",
+      "[IT Rules r.3]",
+      "[DPDP Rules r.7]"
+    ],
+    "reason": "Citation validation failed",
+    "elapsed_seconds": 147.5,
+    "expected_status": "refused"
+  }
+]

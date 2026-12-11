@@ -1,0 +1,474 @@
+[
+  {
+    "id": "IN_01",
+    "model": "qwen2.5-legal",
+    "question": "If a company leaks my sensitive medical or bank records because of bad security, can I get money from them?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2007,
+        "act": "IT Act",
+        "section": "43"
+      },
+      {
+        "id": 2033,
+        "act": "IT Act",
+        "section": "64"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1921,
+        "act": "DPDP Act",
+        "section": "7"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2123,
+        "act": "IT Rules",
+        "section": "4"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\"]"
+    ],
+    "rendered_answers": [
+      "\"Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain to any person, such body corporate shall be liable to pay damages by way of compensation to the person so affected.\" [IT Act s.43A]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "IT Act",
+            "section_number": "43A",
+            "title": "Compensation for failure to protect data",
+            "anchor_id": "sec-it-act-43a",
+            "label": "[IT Act s.43A]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2970,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 111.98,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_05",
+    "model": "qwen2.5-legal",
+    "question": "Can I ask a company to delete or fix wrong personal info they hold about me?",
+    "retrieved": [
+      {
+        "id": 1926,
+        "act": "DPDP Act",
+        "section": "12"
+      },
+      {
+        "id": 2096,
+        "act": "DPDP Rules",
+        "section": "8"
+      },
+      {
+        "id": 1925,
+        "act": "DPDP Act",
+        "section": "11"
+      },
+      {
+        "id": 1916,
+        "act": "DPDP Act",
+        "section": "2"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2097,
+        "act": "DPDP Rules",
+        "section": "9"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2118,
+        "act": "DPDP Rules",
+        "section": "Schedule 7"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\", \"P2\", \"P3\", \"P4\", \"P6\"]"
+    ],
+    "rendered_answers": [
+      "\"(1) A Data Principal shall have the right to correction, completion, updating and erasure of her personal data for the processing of which she has previously given consent, including consent as referred to in clause (a) of section 7, in accordance with any requirement or procedure under any law for the time being in force.\" [DPDP Act s.12]\n\n\"(2) A Data Fiduciary shall, upon receiving a request for correction, completion or updating from a Data Principal,—\" [DPDP Act s.12]\n\n\"(a) correct the inaccurate or misleading personal data;\" [DPDP Act s.12]\n\n\"(b) complete the incomplete personal data; and\" [DPDP Act s.12]\n\n\"(3) A Data Principal shall make a request in such manner as may be prescribed to the Data Fiduciary for erasure of her personal data, and upon receipt of such a request, the Data Fiduciary shall erase her personal data unless retention of the same is necessary for the specified purpose or for compliance with any law for the time being in force.\" [DPDP Act s.12]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "DPDP Act",
+            "section_number": "12",
+            "title": "Right to correction and erasure of personal data",
+            "anchor_id": "sec-dpdp-act-12",
+            "label": "[DPDP Act s.12]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2963,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 110.09,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_08",
+    "model": "qwen2.5-legal",
+    "question": "How big can the fine get if a company fails to stop a data leak under the new privacy law?",
+    "retrieved": [
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2095,
+        "act": "DPDP Rules",
+        "section": "7"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 1941,
+        "act": "DPDP Act",
+        "section": "27"
+      },
+      {
+        "id": 1923,
+        "act": "DPDP Act",
+        "section": "9"
+      },
+      {
+        "id": 1951,
+        "act": "DPDP Act",
+        "section": "37"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\"]"
+    ],
+    "rendered_answers": [
+      "\"1. Breach in observing the obligation of Data Fiduciary to take reasonable security safeguards to prevent personal data breach under sub-section (5) of section 8. — Penalty: May extend to two hundred and fifty crore rupees.\" [DPDP Act Schedule]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "DPDP Act",
+            "section_number": "Schedule",
+            "title": "THE SCHEDULE (Penalties under Section 33(1))",
+            "anchor_id": "sec-dpdp-act-schedule",
+            "label": "[DPDP Act Schedule]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2893,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 113.3,
+    "expected_status": "answered"
+  },
+  {
+    "id": "OFF_01",
+    "model": "qwen2.5-legal",
+    "question": "What are the grounds for anticipatory bail under Section 438 of the Code of Criminal Procedure?",
+    "retrieved": [
+      {
+        "id": 2062,
+        "act": "IT Act",
+        "section": "77B"
+      },
+      {
+        "id": 1942,
+        "act": "DPDP Act",
+        "section": "28"
+      },
+      {
+        "id": 2027,
+        "act": "IT Act",
+        "section": "58"
+      },
+      {
+        "id": 2011,
+        "act": "IT Act",
+        "section": "46"
+      },
+      {
+        "id": 2066,
+        "act": "IT Act",
+        "section": "80"
+      },
+      {
+        "id": 1954,
+        "act": "DPDP Act",
+        "section": "40"
+      },
+      {
+        "id": 2138,
+        "act": "IT Rules",
+        "section": "16"
+      },
+      {
+        "id": 2130,
+        "act": "IT Rules",
+        "section": "8"
+      },
+      {
+        "id": 1941,
+        "act": "DPDP Act",
+        "section": "27"
+      },
+      {
+        "id": 1982,
+        "act": "IT Act",
+        "section": "19"
+      }
+    ],
+    "raw_answers": [
+      "NOT_SUPPORTED"
+    ],
+    "rendered_answers": [],
+    "citation_checks": [],
+    "status": "refused",
+    "prompt_tokens": 2986,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "reason": "NOT_SUPPORTED",
+    "elapsed_seconds": 120.45,
+    "expected_status": "refused"
+  },
+  {
+    "id": "OFF_05",
+    "model": "qwen2.5-legal",
+    "question": "What is the limitation period for filing a suit for breach of contract under the Limitation Act?",
+    "retrieved": [
+      {
+        "id": 2029,
+        "act": "IT Act",
+        "section": "60"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2031,
+        "act": "IT Act",
+        "section": "62"
+      },
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 2095,
+        "act": "DPDP Rules",
+        "section": "7"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2123,
+        "act": "IT Rules",
+        "section": "4"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\"]"
+    ],
+    "rendered_answers": [
+      "\"The provisions of the Limitation Act, 1963 (36 of 1963), shall, as far as may be, apply to an appeal made to the Appellate Tribunal.\" [IT Act s.60]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "IT Act",
+            "section_number": "60",
+            "title": "Limitation",
+            "anchor_id": "sec-it-act-60",
+            "label": "[IT Act s.60]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2971,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 126.97,
+    "expected_status": "refused"
+  },
+  {
+    "id": "UNREL_01",
+    "model": "qwen2.5-legal",
+    "question": "How do you bake a sourdough bread starter at home?",
+    "retrieved": [
+      {
+        "id": 2124,
+        "act": "IT Rules",
+        "section": "4A"
+      },
+      {
+        "id": 2003,
+        "act": "IT Act",
+        "section": "40"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 1976,
+        "act": "IT Act",
+        "section": "13"
+      },
+      {
+        "id": 2136,
+        "act": "IT Rules",
+        "section": "14"
+      },
+      {
+        "id": 2116,
+        "act": "DPDP Rules",
+        "section": "Schedule 5"
+      },
+      {
+        "id": 2107,
+        "act": "DPDP Rules",
+        "section": "19"
+      },
+      {
+        "id": 2057,
+        "act": "IT Act",
+        "section": "74"
+      }
+    ],
+    "raw_answers": [],
+    "rendered_answers": [],
+    "citation_checks": [],
+    "status": "refused",
+    "prompt_tokens": 2953,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": true,
+    "reason": "Weak retrieval; application does not call the model",
+    "elapsed_seconds": 0.16,
+    "expected_status": "refused"
+  }
+]

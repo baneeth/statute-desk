@@ -1,0 +1,135 @@
+{
+  "review_type": "Agent-assisted reading of actual model answers alongside original handoff IT Act PDF text; no independent human legal sign-off claimed.",
+  "source": "corpus/it_act_2000_updated.pdf",
+  "reviews": [
+    {
+      "id": "E01",
+      "pdf_pages": "8",
+      "outcome": "Pass",
+      "findings": "Section 3(2) supplies asymmetric cryptography and hash function; the selected subsection and its explanation are retained."
+    },
+    {
+      "id": "E02",
+      "pdf_pages": "8-9",
+      "outcome": "Pass",
+      "findings": "Section 3A(2) now includes all conditions (a)-(e), correcting the earlier omitted qualification."
+    },
+    {
+      "id": "E03",
+      "pdf_pages": "9-10",
+      "outcome": "Fail",
+      "findings": "Question concerns writing/legal recognition in section 4. Model selected retention under section 7. Exact quotation, but wrong legal operation; expected-section failure is retained."
+    },
+    {
+      "id": "E04",
+      "pdf_pages": "9",
+      "outcome": "Pass",
+      "findings": "Section 5 retains the requirement for the manner prescribed by Central Government and the signature explanation."
+    },
+    {
+      "id": "E05",
+      "pdf_pages": "9-10",
+      "outcome": "Pass",
+      "findings": "Section 6 now retains filing, licences and payments together with the operative electronic-form consequence and rule power."
+    },
+    {
+      "id": "E06",
+      "pdf_pages": "10",
+      "outcome": "Pass",
+      "findings": "Section 7(1)(c) is reproduced with the exception for automatically generated transmission information."
+    },
+    {
+      "id": "E07",
+      "pdf_pages": "10-11",
+      "outcome": "Pass",
+      "findings": "Section 9 directly denies the right to insist; no positive right has been invented."
+    },
+    {
+      "id": "E08",
+      "pdf_pages": "11",
+      "outcome": "Pass",
+      "findings": "Section 11(c) covers a system programmed by or for the originator; other attribution alternatives remain intact."
+    },
+    {
+      "id": "E09",
+      "pdf_pages": "11",
+      "outcome": "Pass",
+      "findings": "Section 12(2) supplies never-sent consequence for an acknowledgment stipulated as a binding condition."
+    },
+    {
+      "id": "E10",
+      "pdf_pages": "11-12",
+      "outcome": "Pass",
+      "findings": "Section 13 retains the agreement exception, dispatch outside originator control, place of business and multiple/no-business rules."
+    },
+    {
+      "id": "E11",
+      "pdf_pages": "12",
+      "outcome": "Pass",
+      "findings": "Section 14 states the period from application of procedure to verification. Original PDF contains the typographical word he; normalized corpus preserves it rather than silently correcting law text."
+    },
+    {
+      "id": "E12",
+      "pdf_pages": "12",
+      "outcome": "Pass",
+      "findings": "Section 15 retains exclusive control and prescribed storage/affixing conditions, plus private-key explanation."
+    },
+    {
+      "id": "E13",
+      "pdf_pages": "12-13",
+      "outcome": "Pass",
+      "findings": "Section 17(1)-(2) identifies Central Government appointment and its general control/directions."
+    },
+    {
+      "id": "E14",
+      "pdf_pages": "13",
+      "outcome": "Partial",
+      "findings": "Section 18(a),(n) supports both propositions. Additional IT Rules rule 19 excerpt is unnecessary to the question; identifier metric passes but relevance is qualified."
+    },
+    {
+      "id": "E15",
+      "pdf_pages": "14",
+      "outcome": "Pass",
+      "findings": "Section 21(3)(b) expressly prohibits transfer and inheritance; complete subsection retained."
+    },
+    {
+      "id": "E16",
+      "pdf_pages": "14-15",
+      "outcome": "Pass",
+      "findings": "Section 25(3) directly prohibits new certificates during licence suspension."
+    },
+    {
+      "id": "E17",
+      "pdf_pages": "15",
+      "outcome": "Partial",
+      "findings": "Section 30 covers required security, reliability and publication/repository duties. Additional section 16 is general Government rule power and unnecessary to the precise CA-duty question."
+    },
+    {
+      "id": "E18",
+      "pdf_pages": "16",
+      "outcome": "Pass",
+      "findings": "Section 34(1) retains certificate, practice statement, suspension/revocation notice and materially adverse facts."
+    },
+    {
+      "id": "E19",
+      "pdf_pages": "17",
+      "outcome": "Pass",
+      "findings": "Section 37(2) gives fifteen days with the hearing qualification intact; not confused with the distinct ten-day licence provision."
+    },
+    {
+      "id": "E20",
+      "pdf_pages": "18",
+      "outcome": "Pass",
+      "findings": "Section 42(2) requires communication without delay and retains liability-until-notification explanation."
+    }
+  ],
+  "status": "completed",
+  "summary": {
+    "reviewed": 20,
+    "pass": 17,
+    "partial_unnecessary_additional_source": 2,
+    "wrong_legal_operation": 1,
+    "expected_section_passes": 19,
+    "independent_human_legal_signoff": false
+  }
+}

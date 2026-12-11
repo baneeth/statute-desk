@@ -1,0 +1,442 @@
+{
+  "model": "qwen2.5-legal",
+  "profile": {
+    "max_prompt_tokens": 3000,
+    "max_section_chars": 1200,
+    "max_output_tokens": 256,
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "min_dense_score": 0.5,
+    "min_fused_score": 0.018,
+    "extractive_answers": true,
+    "answer_mode": "validated-passage-selection",
+    "qa_sha256": "cbeb729e8ef85187c5af6436eea25c8c0898423b6f0399613f3bf5c3921dd529",
+    "retrieval_sha256": "ecb4162eb28c3aebb6482476c2725156f55cb15995e12e5b38292932899223b0",
+    "dataset_sha256": "685982fd6e1428f4a8feba1e6ce5cc491c66547a92bef09262c18c391a4dcc93"
+  },
+  "run_id": 2,
+  "status": "interrupted",
+  "results": [
+    {
+      "id": "E01",
+      "question": "What cryptographic system and hash function does the IT Act use to authenticate an electronic record?",
+      "expected_sections": [
+        "IT Act:3"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:3"
+      ],
+      "answer": "\"(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.\" [IT Act s.3]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.\" [IT Act s.3]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1937,
+          "act": "DPDP Act",
+          "section": "23"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.8439676761627197,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2999,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 113.61
+    },
+    {
+      "id": "E02",
+      "question": "Which features make an electronic authentication technique reliable under the IT Act?",
+      "expected_sections": [
+        "IT Act:3A"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:3A"
+      ],
+      "answer": "\"(2) For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if—\" [IT Act s.3A]\n\n\"(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\" [IT Act s.3A]\n\n\"(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\" [IT Act s.3A]\n\n\"(c) any alteration to the electronic signature made after affixing such signature is detectable;\" [IT Act s.3A]\n\n\"(d) any alteration to the information made after its authentication by electronic signature is detectable; and\" [IT Act s.3A]",
+      "raw_answers": [
+        "[\"P4\", \"P5\", \"P6\", \"P7\", \"P8\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if—\" [IT Act s.3A]\n\n\"(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\" [IT Act s.3A]\n\n\"(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\" [IT Act s.3A]\n\n\"(c) any alteration to the electronic signature made after affixing such signature is detectable;\" [IT Act s.3A]\n\n\"(d) any alteration to the information made after its authentication by electronic signature is detectable; and\" [IT Act s.3A]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 2077,
+          "act": "IT Act",
+          "section": "87"
+        },
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1954,
+          "act": "DPDP Act",
+          "section": "40"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.7664258480072021,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2976,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 142.53
+    },
+    {
+      "id": "E03",
+      "question": "What accessibility condition must an electronic record satisfy to meet a legal requirement for written information?",
+      "expected_sections": [
+        "IT Act:4"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:7"
+      ],
+      "answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\" [IT Act s.7]\n\n\"(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\" [IT Act s.7]\n\n\"(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\" [IT Act s.7]\n\n\"(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\" [IT Act s.7]",
+      "raw_answers": [
+        "[\"P4\", \"P5\", \"P6\", \"P7\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\" [IT Act s.7]\n\n\"(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\" [IT Act s.7]\n\n\"(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\" [IT Act s.7]\n\n\"(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\" [IT Act s.7]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1964,
+          "act": "IT Act",
+          "section": "4"
+        },
+        {
+          "id": 1968,
+          "act": "IT Act",
+          "section": "7"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 1977,
+          "act": "IT Act",
+          "section": "14"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2138,
+          "act": "IT Rules",
+          "section": "16"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        }
+      ],
+      "max_dense_score": 0.7562939524650574,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2996,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 141.95
+    },
+    {
+      "id": "E04",
+      "question": "How can an electronic signature satisfy a legal requirement that a document bear a person's signature?",
+      "expected_sections": [
+        "IT Act:5"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:5"
+      ],
+      "answer": "\"Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of electronic signature affixed in such manner as may be prescribed by the Central Government.\" [IT Act s.5]\n\n\"Explanation.–For the purposes of this section, \"signed\", with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression \"signature\" shall be construed accordingly.\" [IT Act s.5]",
+      "raw_answers": [
+        "[\"P1\", \"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of electronic signature affixed in such manner as may be prescribed by the Central Government.\" [IT Act s.5]\n\n\"Explanation.–For the purposes of this section, \"signed\", with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression \"signature\" shall be construed accordingly.\" [IT Act s.5]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1965,
+          "act": "IT Act",
+          "section": "5"
+        },
+        {
+          "id": 1978,
+          "act": "IT Act",
+          "section": "15"
+        },
+        {
+          "id": 1972,
+          "act": "IT Act",
+          "section": "10"
+        },
+        {
+          "id": 1964,
+          "act": "IT Act",
+          "section": "4"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2110,
+          "act": "DPDP Rules",
+          "section": "22"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        }
+      ],
+      "max_dense_score": 0.8035687208175659,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2994,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 151.11
+    },
+    {
+      "id": "E05",
+      "question": "Can government filings, licence grants and fee payments use prescribed electronic forms?",
+      "expected_sections": [
+        "IT Act:6"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:6"
+      ],
+      "answer": "\"(1) Where any law provides for—\" [IT Act s.6]\n\n\"(a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in a particular manner;\" [IT Act s.6]\n\n\"(b) the issue or grant of any licence, permit, sanction or approval by whatever name called in a particular manner;\" [IT Act s.6]\n\n\"(a) the manner and format in which such electronic records shall be filed, created or issued;\" [IT Act s.6]\n\n\"(b) the manner or method of payment of any fee or charges for filing, creation or issue any electronic record under clause (a).\" [IT Act s.6]",
+      "raw_answers": [
+        "[\"P1\", \"P2\", \"P3\", \"P6\", \"P7\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Where any law provides for—\" [IT Act s.6]\n\n\"(a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in a particular manner;\" [IT Act s.6]\n\n\"(b) the issue or grant of any licence, permit, sanction or approval by whatever name called in a particular manner;\" [IT Act s.6]\n\n\"(a) the manner and format in which such electronic records shall be filed, created or issued;\" [IT Act s.6]\n\n\"(b) the manner or method of payment of any fee or charges for filing, creation or issue any electronic record under clause (a).\" [IT Act s.6]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 1985,
+          "act": "IT Act",
+          "section": "22"
+        },
+        {
+          "id": 1998,
+          "act": "IT Act",
+          "section": "35"
+        },
+        {
+          "id": 1984,
+          "act": "IT Act",
+          "section": "21"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2110,
+          "act": "DPDP Rules",
+          "section": "22"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2100,
+          "act": "DPDP Rules",
+          "section": "12"
+        }
+      ],
+      "max_dense_score": 0.7572404146194458,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2999,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 142.22
+    }
+  ],
+  "interruption_reason": "Stopped after source review found that selecting isolated list clauses could omit operative consequences. Subsections are grouped in the subsequent implementation."
+}

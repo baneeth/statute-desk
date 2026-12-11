@@ -1,0 +1,18 @@
+{
+  "archive": "statute-desk-1.0.0-windows-offline.zip",
+  "archive_sha256": "a6470a8288f21dd16318e2f40829bde00195d7f31fd83f0d8de1238fdaaeadd7",
+  "exit_code": 0,
+  "elapsed_seconds": 471.83,
+  "environment": "Fresh ZIP extraction and isolated Python venv on the same Windows machine; package/model network access disabled by offline environment settings. Not an independently provisioned PC.",
+  "extraction_directory": "C:\\Users\\banee\\AppData\\Local\\Temp\\statute-desk-final-offline-26wg0pa8\\statute-desk-1.0.0",
+  "source_hashes": {
+    "app/qa.py": "7911b35248d7a37fedc5799d7c739c72540a79fc5c26bbef3e0df3dd90fed077",
+    "app/retrieval.py": "ecb4162eb28c3aebb6482476c2725156f55cb15995e12e5b38292932899223b0",
+    "app/main.py": "6742d11a03d620eb6008ac9acaa5b4de2dc2bf5a86452c6167afd5015e4fe3b4",
+    "app/workspace.py": "6fc4be540e097d7639a6ef5eaf429ea79ab99731cfc21e536f7222090f6acf81",
+    "eval/questions.json": "685982fd6e1428f4a8feba1e6ce5cc491c66547a92bef09262c18c391a4dcc93"
+  },
+  "tests_exit_code": 0,
+  "smoke_exit_code": 0,
+  "smoke_output": "Fresh installation: real account login, library and health passed\n"
+}

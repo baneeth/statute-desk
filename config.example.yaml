@@ -1,0 +1,41 @@
+# Copy this file to config.yaml and fill in your OpenAI-compatible LLM credentials.
+# Do not commit config.yaml with real keys.
+
+llm:
+  base_url: "http://localhost:11434/v1"
+  api_key: "ollama"  # Non-secret value required by the SDK; Ollama ignores it.
+  model: "qwen2.5-legal"
+  temperature: 0.0
+  timeout_seconds: 300
+  max_prompt_tokens: 3000
+  max_section_chars: 1200
+  max_output_tokens: 256
+  extractive_answers: true
+
+embedding:
+  model_name: "BAAI/bge-small-en-v1.5"
+
+database:
+  path: "data/legal.db"
+
+corpus:
+  dir: "corpus"
+
+retrieval:
+  top_k_chunks: 20
+  top_k_per_act: 4
+  top_k_sections: 8
+  max_context_sections: 10
+  # Conservative floor calibrated from 15+1 questions (unrelated query: dense=0.4256, RRF=0.01639;
+  # all 10 loose in-scope queries: dense>=0.6155, RRF>=0.02971). Legal off-topic queries pass
+  # this floor and are refused by the LLM step (NOT_SUPPORTED):
+  min_dense_score: 0.50
+  min_fused_score: 0.018
+
+auth:
+  enabled: true
+  secure_cookie: false  # Set true when served behind HTTPS.
+
+reranker:
+  enabled: true
+  model_name: "cross-encoder/ms-marco-MiniLM-L6-v2"

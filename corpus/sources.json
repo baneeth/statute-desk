@@ -1,0 +1,36 @@
+[
+  {
+    "act_code": "DPDP Rules",
+    "file": "dpdp_rules_2025.pdf",
+    "source_url": "https://www.meity.gov.in/static/uploads/2025/11/53450e6e5dc0bfa85ebd78686cadad39.pdf",
+    "retrieved_on": "2026-12-10",
+    "sha256": "eabc7d05e013144615d78ddc0e8b9c9aac1920e814f4fad38ce6560951f5aa08",
+    "provisions": 30,
+    "version": "2025 original Gazette; staggered commencement in rule 1"
+  },
+  {
+    "act_code": "IT Rules",
+    "file": "it_rules_2021_updated_2026.pdf",
+    "source_url": "https://www.meity.gov.in/static/uploads/2026/03/0b576f2071694b52e4cd6bb1b6dfab1e.pdf",
+    "retrieved_on": "2026-12-10",
+    "sha256": "a4c1a468dab5ffa29280a8d37a10a2a0d4d2644394ce5254db5b9eb714422c9d",
+    "provisions": 24,
+    "version": "Consolidated update 10.02.2026; source listing also references corrigenda 26.02.2026"
+  },
+  {
+    "act_code": "IT Act",
+    "file": "it_act_2000_updated.pdf",
+    "source_url": "https://www.indiacode.nic.in/indiacode/handle/123456789/1999?locale=en",
+    "sha256": "e71725fa32e892f887308816046c42275fc855b5cbb4ee1063cdbd518f165140",
+    "version": "Original handoff PDF; official reference link identified, binary provenance not independently verified",
+    "provenance": "supplied archive"
+  },
+  {
+    "act_code": "DPDP Act",
+    "file": "dpdp_act_2023.pdf",
+    "source_url": "https://egazette.gov.in/WriteReadData/2023/248045.pdf",
+    "sha256": "4deb23981d3010c8225a2ff6149e7243dc2268455b299e283afebdd7b72a7d15",
+    "version": "Original handoff PDF; official reference link identified, binary provenance not independently verified",
+    "provenance": "supplied archive"
+  }
+]

@@ -1,0 +1,3296 @@
+{
+  "model": "qwen2.5-legal",
+  "profile": {
+    "max_prompt_tokens": 3000,
+    "max_section_chars": 1200,
+    "max_output_tokens": 256,
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "min_dense_score": 0.5,
+    "min_fused_score": 0.018,
+    "extractive_answers": true,
+    "answer_mode": "validated-passage-selection",
+    "qa_sha256": "7911b35248d7a37fedc5799d7c739c72540a79fc5c26bbef3e0df3dd90fed077",
+    "retrieval_sha256": "ecb4162eb28c3aebb6482476c2725156f55cb15995e12e5b38292932899223b0",
+    "dataset_sha256": "685982fd6e1428f4a8feba1e6ce5cc491c66547a92bef09262c18c391a4dcc93"
+  },
+  "run_id": 3,
+  "status": "completed",
+  "elapsed_seconds": 2790.52,
+  "citation_accuracy": 88.57142857142857,
+  "correct_refusal_rate": 100.0,
+  "results": [
+    {
+      "id": "E01",
+      "question": "What cryptographic system and hash function does the IT Act use to authenticate an electronic record?",
+      "expected_sections": [
+        "IT Act:3"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:3"
+      ],
+      "answer": "\"(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.\nExplanation.–For the purposes of this sub-section, \"hash function\" means an algorithm mapping or translation of one sequence of bits into another, generally smaller, set known as \"hash result\" such that an electronic record yields the same hash result every time the algorithm is executed with the same electronic record as its input making it computationally infeasible–\n(a) to derive or reconstruct the original electronic record from the hash result produced by the algorithm;\n(b) that two electronic records can produce the same hash result using the algorithm.\" [IT Act s.3]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.\nExplanation.–For the purposes of this sub-section, \"hash function\" means an algorithm mapping or translation of one sequence of bits into another, generally smaller, set known as \"hash result\" such that an electronic record yields the same hash result every time the algorithm is executed with the same electronic record as its input making it computationally infeasible–\n(a) to derive or reconstruct the original electronic record from the hash result produced by the algorithm;\n(b) that two electronic records can produce the same hash result using the algorithm.\" [IT Act s.3]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1937,
+          "act": "DPDP Act",
+          "section": "23"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.8439676761627197,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2637,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 142.25
+    },
+    {
+      "id": "E02",
+      "question": "Which features make an electronic authentication technique reliable under the IT Act?",
+      "expected_sections": [
+        "IT Act:3A"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:3A"
+      ],
+      "answer": "\"(2) For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if—\n(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\n(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\n(c) any alteration to the electronic signature made after affixing such signature is detectable;\n(d) any alteration to the information made after its authentication by electronic signature is detectable; and\n(e) it fulfils such other conditions which may be prescribed.\" [IT Act s.3A]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if—\n(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\n(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\n(c) any alteration to the electronic signature made after affixing such signature is detectable;\n(d) any alteration to the information made after its authentication by electronic signature is detectable; and\n(e) it fulfils such other conditions which may be prescribed.\" [IT Act s.3A]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 2077,
+          "act": "IT Act",
+          "section": "87"
+        },
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1954,
+          "act": "DPDP Act",
+          "section": "40"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.7664258480072021,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 1554,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 46.08
+    },
+    {
+      "id": "E03",
+      "question": "What accessibility condition must an electronic record satisfy to meet a legal requirement for written information?",
+      "expected_sections": [
+        "IT Act:4"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:7"
+      ],
+      "answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\n(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\n(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\n(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\nProvided that this clause does not apply to any information which is automatically generated solely for the purpose of enabling an electronic record to be despatched or received.\" [IT Act s.7]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\n(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\n(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\n(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\nProvided that this clause does not apply to any information which is automatically generated solely for the purpose of enabling an electronic record to be despatched or received.\" [IT Act s.7]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1964,
+          "act": "IT Act",
+          "section": "4"
+        },
+        {
+          "id": 1968,
+          "act": "IT Act",
+          "section": "7"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 1977,
+          "act": "IT Act",
+          "section": "14"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2138,
+          "act": "IT Rules",
+          "section": "16"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        }
+      ],
+      "max_dense_score": 0.7562939524650574,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2944,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 101.25
+    },
+    {
+      "id": "E04",
+      "question": "How can an electronic signature satisfy a legal requirement that a document bear a person's signature?",
+      "expected_sections": [
+        "IT Act:5"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:5"
+      ],
+      "answer": "\"Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of electronic signature affixed in such manner as may be prescribed by the Central Government.\nExplanation.–For the purposes of this section, \"signed\", with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression \"signature\" shall be construed accordingly.\" [IT Act s.5]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of electronic signature affixed in such manner as may be prescribed by the Central Government.\nExplanation.–For the purposes of this section, \"signed\", with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression \"signature\" shall be construed accordingly.\" [IT Act s.5]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1965,
+          "act": "IT Act",
+          "section": "5"
+        },
+        {
+          "id": 1978,
+          "act": "IT Act",
+          "section": "15"
+        },
+        {
+          "id": 1972,
+          "act": "IT Act",
+          "section": "10"
+        },
+        {
+          "id": 1964,
+          "act": "IT Act",
+          "section": "4"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2110,
+          "act": "DPDP Rules",
+          "section": "22"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        }
+      ],
+      "max_dense_score": 0.8035687208175659,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 994,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 25.39
+    },
+    {
+      "id": "E05",
+      "question": "Can government filings, licence grants and fee payments use prescribed electronic forms?",
+      "expected_sections": [
+        "IT Act:6"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:6"
+      ],
+      "answer": "\"(1) Where any law provides for—\n(a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in a particular manner;\n(b) the issue or grant of any licence, permit, sanction or approval by whatever name called in a particular manner;\n(c) the receipt or payment of money in a particular manner, then, notwithstanding anything contained in any other law for the time being in force, such requirement shall be deemed to have been satisfied if such filing, issue, grant, receipt or payment, as the case may be, is effected by means of such electronic form as may be prescribed by the appropriate Government.\" [IT Act s.6]\n\n\"(2) The appropriate Government may, for the purposes of sub-section (1), by rules, prescribe—\n(a) the manner and format in which such electronic records shall be filed, created or issued;\n(b) the manner or method of payment of any fee or charges for filing, creation or issue any electronic record under clause (a).\" [IT Act s.6]",
+      "raw_answers": [
+        "[\"P1\", \"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Where any law provides for—\n(a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in a particular manner;\n(b) the issue or grant of any licence, permit, sanction or approval by whatever name called in a particular manner;\n(c) the receipt or payment of money in a particular manner, then, notwithstanding anything contained in any other law for the time being in force, such requirement shall be deemed to have been satisfied if such filing, issue, grant, receipt or payment, as the case may be, is effected by means of such electronic form as may be prescribed by the appropriate Government.\" [IT Act s.6]\n\n\"(2) The appropriate Government may, for the purposes of sub-section (1), by rules, prescribe—\n(a) the manner and format in which such electronic records shall be filed, created or issued;\n(b) the manner or method of payment of any fee or charges for filing, creation or issue any electronic record under clause (a).\" [IT Act s.6]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 1985,
+          "act": "IT Act",
+          "section": "22"
+        },
+        {
+          "id": 1998,
+          "act": "IT Act",
+          "section": "35"
+        },
+        {
+          "id": 1984,
+          "act": "IT Act",
+          "section": "21"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2110,
+          "act": "DPDP Rules",
+          "section": "22"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2100,
+          "act": "DPDP Rules",
+          "section": "12"
+        }
+      ],
+      "max_dense_score": 0.7572404146194458,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2797,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 93.77
+    },
+    {
+      "id": "E06",
+      "question": "What information about origin, destination and dispatch must be kept when retaining an electronic record?",
+      "expected_sections": [
+        "IT Act:7"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:7"
+      ],
+      "answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\n(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\n(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\n(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\nProvided that this clause does not apply to any information which is automatically generated solely for the purpose of enabling an electronic record to be despatched or received.\" [IT Act s.7]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—\n(a) the information contained therein remains accessible so as to be usable for a subsequent reference;\n(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;\n(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:\nProvided that this clause does not apply to any information which is automatically generated solely for the purpose of enabling an electronic record to be despatched or received.\" [IT Act s.7]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1968,
+          "act": "IT Act",
+          "section": "7"
+        },
+        {
+          "id": 1975,
+          "act": "IT Act",
+          "section": "12"
+        },
+        {
+          "id": 1974,
+          "act": "IT Act",
+          "section": "11"
+        },
+        {
+          "id": 1976,
+          "act": "IT Act",
+          "section": "13"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        }
+      ],
+      "max_dense_score": 0.7488687038421631,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2939,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 104.83
+    },
+    {
+      "id": "E07",
+      "question": "Does the IT Act give someone a right to insist that a government department accept an electronic document?",
+      "expected_sections": [
+        "IT Act:9"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:9"
+      ],
+      "answer": "\"Nothing contained in sections 6, 7 and 8 shall confer a right upon any person to insist that any Ministry or Department of the Central Government or the State Government or any authority or body established by or under any law or controlled or funded by the Central or State Government should accept, issue, create, retain and preserve any document in the form of electronic records or effect any monetary transaction in the electronic form.\" [IT Act s.9]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Nothing contained in sections 6, 7 and 8 shall confer a right upon any person to insist that any Ministry or Department of the Central Government or the State Government or any authority or body established by or under any law or controlled or funded by the Central or State Government should accept, issue, create, retain and preserve any document in the form of electronic records or effect any monetary transaction in the electronic form.\" [IT Act s.9]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1971,
+          "act": "IT Act",
+          "section": "9"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 2065,
+          "act": "IT Act",
+          "section": "79A"
+        },
+        {
+          "id": 1972,
+          "act": "IT Act",
+          "section": "10"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1936,
+          "act": "DPDP Act",
+          "section": "22"
+        },
+        {
+          "id": 1968,
+          "act": "IT Act",
+          "section": "7"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        }
+      ],
+      "max_dense_score": 0.821923017501831,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 1998,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 61.55
+    },
+    {
+      "id": "E08",
+      "question": "When is an automatically sent electronic record attributed to its originator?",
+      "expected_sections": [
+        "IT Act:11"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:11"
+      ],
+      "answer": "\"An electronic record shall be attributed to the originator—\n(a) if it was sent by the originator himself;\n(b) by a person who had the authority to act on behalf of the originator in respect of that electronic record; or\n(c) by an information system programmed by or on behalf of the originator to operate automatically.\" [IT Act s.11]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"An electronic record shall be attributed to the originator—\n(a) if it was sent by the originator himself;\n(b) by a person who had the authority to act on behalf of the originator in respect of that electronic record; or\n(c) by an information system programmed by or on behalf of the originator to operate automatically.\" [IT Act s.11]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1974,
+          "act": "IT Act",
+          "section": "11"
+        },
+        {
+          "id": 1975,
+          "act": "IT Act",
+          "section": "12"
+        },
+        {
+          "id": 1976,
+          "act": "IT Act",
+          "section": "13"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.8190182447433472,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2827,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 94.7
+    },
+    {
+      "id": "E09",
+      "question": "What happens when the originator makes an electronic record binding only after acknowledgment, but none arrives?",
+      "expected_sections": [
+        "IT Act:12"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:12"
+      ],
+      "answer": "\"(2) Where the originator has stipulated that the electronic record shall be binding only on receipt of an acknowledgment of such electronic record by him, then unless acknowledgment has been so received, the electronic record shall he deemed to have been never sent by the originator.\" [IT Act s.12]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) Where the originator has stipulated that the electronic record shall be binding only on receipt of an acknowledgment of such electronic record by him, then unless acknowledgment has been so received, the electronic record shall he deemed to have been never sent by the originator.\" [IT Act s.12]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1975,
+          "act": "IT Act",
+          "section": "12"
+        },
+        {
+          "id": 1974,
+          "act": "IT Act",
+          "section": "11"
+        },
+        {
+          "id": 1976,
+          "act": "IT Act",
+          "section": "13"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1955,
+          "act": "DPDP Act",
+          "section": "41"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        }
+      ],
+      "max_dense_score": 0.8167773485183716,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2016,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 56.26
+    },
+    {
+      "id": "E10",
+      "question": "When does dispatch of an electronic record occur, and where is it deemed dispatched?",
+      "expected_sections": [
+        "IT Act:13"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:13"
+      ],
+      "answer": "\"(1) Save as otherwise agreed to between the originator and the addressee, the despatch of an electronic record occurs when it enters a computer resource outside the control of the originator.\" [IT Act s.13]\n\n\"(3) Save as otherwise agreed to between the originator and the addressee, an electronic record is deemed to be despatched at the place where the originator has his place of business, and is deemed to be received at the place where the addressee has his place of business.\" [IT Act s.13]\n\n\"(5) For the purposes of this section,–\n(a) if the originator or the addressee has more than one place of business, the principal place of business, shall be the place of business;\n(b) if the originator or the addressee does not have a place of business, his usual place of residence shall be deemed to be the place of business;\n(c) \"usual place of residence\", in relation to a body corporate, means the place where it is registered.\" [IT Act s.13]",
+      "raw_answers": [
+        "[\"P1\", \"P2\", \"P4\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Save as otherwise agreed to between the originator and the addressee, the despatch of an electronic record occurs when it enters a computer resource outside the control of the originator.\" [IT Act s.13]\n\n\"(3) Save as otherwise agreed to between the originator and the addressee, an electronic record is deemed to be despatched at the place where the originator has his place of business, and is deemed to be received at the place where the addressee has his place of business.\" [IT Act s.13]\n\n\"(5) For the purposes of this section,–\n(a) if the originator or the addressee has more than one place of business, the principal place of business, shall be the place of business;\n(b) if the originator or the addressee does not have a place of business, his usual place of residence shall be deemed to be the place of business;\n(c) \"usual place of residence\", in relation to a body corporate, means the place where it is registered.\" [IT Act s.13]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1976,
+          "act": "IT Act",
+          "section": "13"
+        },
+        {
+          "id": 1975,
+          "act": "IT Act",
+          "section": "12"
+        },
+        {
+          "id": 1977,
+          "act": "IT Act",
+          "section": "14"
+        },
+        {
+          "id": 1968,
+          "act": "IT Act",
+          "section": "7"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2138,
+          "act": "IT Rules",
+          "section": "16"
+        },
+        {
+          "id": 2137,
+          "act": "IT Rules",
+          "section": "15"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        }
+      ],
+      "max_dense_score": 0.7322588562965393,
+      "max_fused_score": 0.03225806451612903,
+      "prompt_tokens": 2995,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 97.31
+    },
+    {
+      "id": "E11",
+      "question": "For what period is a record deemed secure after a security procedure is applied?",
+      "expected_sections": [
+        "IT Act:14"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:14"
+      ],
+      "answer": "\"Where any security procedure has been applied to an electronic record at a specific point of time, then such record shall he deemed to be a secure electronic record from such point of time to the time of verification.\" [IT Act s.14]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Where any security procedure has been applied to an electronic record at a specific point of time, then such record shall he deemed to be a secure electronic record from such point of time to the time of verification.\" [IT Act s.14]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1977,
+          "act": "IT Act",
+          "section": "14"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 2094,
+          "act": "DPDP Rules",
+          "section": "6"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2125,
+          "act": "IT Rules",
+          "section": "4B"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        }
+      ],
+      "max_dense_score": 0.8228887319564819,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 432,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 5.62
+    },
+    {
+      "id": "E12",
+      "question": "Whose control over signature creation data is required for a secure electronic signature?",
+      "expected_sections": [
+        "IT Act:15"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:15"
+      ],
+      "answer": "\"An electronic signature shall be deemed to be a secure electronic signature if—\n(i) the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and\n(ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed.\nExplanation.–In case of digital signature, the \"signature creation data\" means the private key of the subscriber.\" [IT Act s.15]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"An electronic signature shall be deemed to be a secure electronic signature if—\n(i) the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and\n(ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed.\nExplanation.–In case of digital signature, the \"signature creation data\" means the private key of the subscriber.\" [IT Act s.15]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1978,
+          "act": "IT Act",
+          "section": "15"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 1972,
+          "act": "IT Act",
+          "section": "10"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 2094,
+          "act": "DPDP Rules",
+          "section": "6"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2098,
+          "act": "DPDP Rules",
+          "section": "10"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        }
+      ],
+      "max_dense_score": 0.8186835050582886,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2989,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 102.36
+    },
+    {
+      "id": "E13",
+      "question": "Who appoints the Controller of Certifying Authorities and who controls the Controller's functions?",
+      "expected_sections": [
+        "IT Act:17"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:17"
+      ],
+      "answer": "\"(1) The Central Government may, by notification in the Official Gazette, appoint a Controller of Certifying Authorities for the purposes of this Act and may also by the same or subsequent notification appoint such number of Deputy Controllers , Assistant Controllers, other officers and employees as it deems fit.\" [IT Act s.17]\n\n\"(2) The Controller shall discharge his functions under this Act subject to the general control and directions of the Central Government.\" [IT Act s.17]",
+      "raw_answers": [
+        "[\"P1\", \"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) The Central Government may, by notification in the Official Gazette, appoint a Controller of Certifying Authorities for the purposes of this Act and may also by the same or subsequent notification appoint such number of Deputy Controllers , Assistant Controllers, other officers and employees as it deems fit.\" [IT Act s.17]\n\n\"(2) The Controller shall discharge his functions under this Act subject to the general control and directions of the Central Government.\" [IT Act s.17]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1980,
+          "act": "IT Act",
+          "section": "17"
+        },
+        {
+          "id": 1981,
+          "act": "IT Act",
+          "section": "18"
+        },
+        {
+          "id": 2046,
+          "act": "IT Act",
+          "section": "68"
+        },
+        {
+          "id": 1982,
+          "act": "IT Act",
+          "section": "19"
+        },
+        {
+          "id": 1938,
+          "act": "DPDP Act",
+          "section": "24"
+        },
+        {
+          "id": 2135,
+          "act": "IT Rules",
+          "section": "13"
+        },
+        {
+          "id": 1933,
+          "act": "DPDP Act",
+          "section": "19"
+        },
+        {
+          "id": 2105,
+          "act": "DPDP Rules",
+          "section": "17"
+        },
+        {
+          "id": 2134,
+          "act": "IT Rules",
+          "section": "12"
+        },
+        {
+          "id": 2137,
+          "act": "IT Rules",
+          "section": "15"
+        }
+      ],
+      "max_dense_score": 0.7809100151062012,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2891,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 84.73
+    },
+    {
+      "id": "E14",
+      "question": "Can the Controller supervise Certifying Authorities and maintain a publicly accessible disclosure database?",
+      "expected_sections": [
+        "IT Act:18"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:18",
+        "IT Rules:19"
+      ],
+      "answer": "\"The Controller may perform all or any of the following functions, namely:–\n(a) exercising supervision over the activities of the Certifying Authorities;\n(b) certifying public keys of the Certifying Authorities;\n(c) laying down the standards to be maintained by the Certifying Authorities;\n(d) specifying the qualifications and experience which employees of the Certifying Authority should possess;\n(e) specifying the conditions subject to which the Certifying Authorities shall conduct their business;\n(f) specifying the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a electronic signature Certificate and the public key;\n(g) specifying the form and content of a electronic signature Certificate and the key;\n(h) specifying the form and manner in which accounts shall be maintained by the Certifying Authorities;\n(i) specifying the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them;\n(j) facilitating the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems;\n(k) specifying the manner in which the Certifying Authorities shall conduct their dealings with the subscribers;\n(l) resolving any conflict of interests between the Certifying Authorities and the subscribers;\n(m) laying down the duties of the Certifying Authorities;\n(n) maintaining a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public.\" [IT Act s.18]\n\n\"full disclosure of all grievances received by it, the manner in which the grievances are disposed of,\nthe action taken on the grievance, the reply sent to the complainant, the orders or directions received\nby it under these rules and action taken on such orders or directions.\" [IT Rules r.19]",
+      "raw_answers": [
+        "[\"P1\", \"P13\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"The Controller may perform all or any of the following functions, namely:–\n(a) exercising supervision over the activities of the Certifying Authorities;\n(b) certifying public keys of the Certifying Authorities;\n(c) laying down the standards to be maintained by the Certifying Authorities;\n(d) specifying the qualifications and experience which employees of the Certifying Authority should possess;\n(e) specifying the conditions subject to which the Certifying Authorities shall conduct their business;\n(f) specifying the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a electronic signature Certificate and the public key;\n(g) specifying the form and content of a electronic signature Certificate and the key;\n(h) specifying the form and manner in which accounts shall be maintained by the Certifying Authorities;\n(i) specifying the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them;\n(j) facilitating the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems;\n(k) specifying the manner in which the Certifying Authorities shall conduct their dealings with the subscribers;\n(l) resolving any conflict of interests between the Certifying Authorities and the subscribers;\n(m) laying down the duties of the Certifying Authorities;\n(n) maintaining a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public.\" [IT Act s.18]\n\n\"full disclosure of all grievances received by it, the manner in which the grievances are disposed of,\nthe action taken on the grievance, the reply sent to the complainant, the orders or directions received\nby it under these rules and action taken on such orders or directions.\" [IT Rules r.19]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1981,
+          "act": "IT Act",
+          "section": "18"
+        },
+        {
+          "id": 1980,
+          "act": "IT Act",
+          "section": "17"
+        },
+        {
+          "id": 1982,
+          "act": "IT Act",
+          "section": "19"
+        },
+        {
+          "id": 2079,
+          "act": "IT Act",
+          "section": "89"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2139,
+          "act": "IT Rules",
+          "section": "17"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        },
+        {
+          "id": 1984,
+          "act": "IT Act",
+          "section": "21"
+        }
+      ],
+      "max_dense_score": 0.6949536800384521,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 1989,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 48.31
+    },
+    {
+      "id": "E15",
+      "question": "Is a licence to issue electronic signature certificates transferable or heritable?",
+      "expected_sections": [
+        "IT Act:21"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:21"
+      ],
+      "answer": "\"(3) A licence granted under this section shall—\n(a) be valid for such period as may be prescribed by the Central Government;\n(b) not be transferable or heritable;\n(c) be subject to such terms and conditions as may be specified by the regulations.\" [IT Act s.21]",
+      "raw_answers": [
+        "[\"P3\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(3) A licence granted under this section shall—\n(a) be valid for such period as may be prescribed by the Central Government;\n(b) not be transferable or heritable;\n(c) be subject to such terms and conditions as may be specified by the regulations.\" [IT Act s.21]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1984,
+          "act": "IT Act",
+          "section": "21"
+        },
+        {
+          "id": 1998,
+          "act": "IT Act",
+          "section": "35"
+        },
+        {
+          "id": 2077,
+          "act": "IT Act",
+          "section": "87"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        }
+      ],
+      "max_dense_score": 0.7861850261688232,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2922,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 73.27
+    },
+    {
+      "id": "E16",
+      "question": "May a Certifying Authority issue new certificates while its licence is suspended?",
+      "expected_sections": [
+        "IT Act:25"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:25"
+      ],
+      "answer": "\"(3) No Certifying Authority whose licence has been suspended shall issue any electronic signature Certificate during such suspension.\" [IT Act s.25]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(3) No Certifying Authority whose licence has been suspended shall issue any electronic signature Certificate during such suspension.\" [IT Act s.25]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1988,
+          "act": "IT Act",
+          "section": "25"
+        },
+        {
+          "id": 1996,
+          "act": "IT Act",
+          "section": "33"
+        },
+        {
+          "id": 1989,
+          "act": "IT Act",
+          "section": "26"
+        },
+        {
+          "id": 1984,
+          "act": "IT Act",
+          "section": "21"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        },
+        {
+          "id": 2099,
+          "act": "DPDP Rules",
+          "section": "11"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        }
+      ],
+      "max_dense_score": 0.792759895324707,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2992,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 76.64
+    },
+    {
+      "id": "E17",
+      "question": "What security and reliability procedures must a Certifying Authority follow?",
+      "expected_sections": [
+        "IT Act:30"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:16",
+        "IT Act:30"
+      ],
+      "answer": "\"Every Certifying Authority shall,—\n(a) make use of hardware, software and procedures that are secure from intrusion and misuse;\n(b) provide a reasonable level of reliability in its services which are reasonably suited to the performance of intended functions;\n(c) adhere to security procedures to ensure that the secrecy and privacy of the electronic signatures are assured; *** (ca) be the repository of all electronic signature Certificates issued under this Act;\n(cb) publish information regarding its practices, electronic signature Certificates and current status of such certificates; and\n(d) observe such other standards as may be specified by regulations.\" [IT Act s.30]\n\n\"The Central Government may, for the purposes of sections 14 and 15, prescribe the security procedures and practices:\nProvided that in prescribing such security procedures and practices, the Central Government shall have regard to the commercial circumstances, nature of transactions and such other related factors as it may consider appropriate.\" [IT Act s.16]",
+      "raw_answers": [
+        "[\"P1\", \"P5\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Every Certifying Authority shall,—\n(a) make use of hardware, software and procedures that are secure from intrusion and misuse;\n(b) provide a reasonable level of reliability in its services which are reasonably suited to the performance of intended functions;\n(c) adhere to security procedures to ensure that the secrecy and privacy of the electronic signatures are assured; *** (ca) be the repository of all electronic signature Certificates issued under this Act;\n(cb) publish information regarding its practices, electronic signature Certificates and current status of such certificates; and\n(d) observe such other standards as may be specified by regulations.\" [IT Act s.30]\n\n\"The Central Government may, for the purposes of sections 14 and 15, prescribe the security procedures and practices:\nProvided that in prescribing such security procedures and practices, the Central Government shall have regard to the commercial circumstances, nature of transactions and such other related factors as it may consider appropriate.\" [IT Act s.16]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 1997,
+          "act": "IT Act",
+          "section": "34"
+        },
+        {
+          "id": 1994,
+          "act": "IT Act",
+          "section": "31"
+        },
+        {
+          "id": 1979,
+          "act": "IT Act",
+          "section": "16"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2099,
+          "act": "DPDP Rules",
+          "section": "11"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        },
+        {
+          "id": 1977,
+          "act": "IT Act",
+          "section": "14"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        }
+      ],
+      "max_dense_score": 0.8292559385299683,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 1438,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 31.52
+    },
+    {
+      "id": "E18",
+      "question": "What must a Certifying Authority disclose about its practices and the revocation or suspension of its certificate?",
+      "expected_sections": [
+        "IT Act:34"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:34"
+      ],
+      "answer": "\"(1) Every Certifying Authority shall disclose in the manner specified by regulations—\n(a) its electronic signature Certificate ***;\n(b) any certification practice statement relevant thereto;\n(c) notice of the revocation or suspension of its Certifying Authority certificate, if any; and\n(d) any other fact that materially and adversely affects either the reliability of a electronic signature Certificate, which that Authority has issued, or the Authority's ability to perform its services.\" [IT Act s.34]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) Every Certifying Authority shall disclose in the manner specified by regulations—\n(a) its electronic signature Certificate ***;\n(b) any certification practice statement relevant thereto;\n(c) notice of the revocation or suspension of its Certifying Authority certificate, if any; and\n(d) any other fact that materially and adversely affects either the reliability of a electronic signature Certificate, which that Authority has issued, or the Authority's ability to perform its services.\" [IT Act s.34]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1997,
+          "act": "IT Act",
+          "section": "34"
+        },
+        {
+          "id": 2002,
+          "act": "IT Act",
+          "section": "39"
+        },
+        {
+          "id": 2001,
+          "act": "IT Act",
+          "section": "38"
+        },
+        {
+          "id": 1989,
+          "act": "IT Act",
+          "section": "26"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2124,
+          "act": "IT Rules",
+          "section": "4A"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        }
+      ],
+      "max_dense_score": 0.806639552116394,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2812,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 69.74
+    },
+    {
+      "id": "E19",
+      "question": "How long may a Digital Signature Certificate remain suspended without a hearing?",
+      "expected_sections": [
+        "IT Act:37"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:37"
+      ],
+      "answer": "\"(2) A Digital Signature Certificate shall not be suspended for a period exceeding fifteen days unless the subscriber has been given an opportunity of being heard in the matter.\" [IT Act s.37]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) A Digital Signature Certificate shall not be suspended for a period exceeding fifteen days unless the subscriber has been given an opportunity of being heard in the matter.\" [IT Act s.37]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2000,
+          "act": "IT Act",
+          "section": "37"
+        },
+        {
+          "id": 2002,
+          "act": "IT Act",
+          "section": "39"
+        },
+        {
+          "id": 2056,
+          "act": "IT Act",
+          "section": "73"
+        },
+        {
+          "id": 2001,
+          "act": "IT Act",
+          "section": "38"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2138,
+          "act": "IT Rules",
+          "section": "16"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        }
+      ],
+      "max_dense_score": 0.8380138278007507,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 1376,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 29.22
+    },
+    {
+      "id": "E20",
+      "question": "What must a subscriber do when the private key corresponding to a certificate is compromised?",
+      "expected_sections": [
+        "IT Act:42"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "IT Act:42"
+      ],
+      "answer": "\"(2) If the private key corresponding to the public key listed in the Digital Signature Certificate has been compromised, then, the subscriber shall communicate the same without any delay to the Certifying Authority in such manner as may be specified by the regulations.\nExplanation.–For the removal of doubts, it is hereby declared that the subscriber shall be liable till he has informed the Certifying Authority that the private key has been compromised.\" [IT Act s.42]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) If the private key corresponding to the public key listed in the Digital Signature Certificate has been compromised, then, the subscriber shall communicate the same without any delay to the Certifying Authority in such manner as may be specified by the regulations.\nExplanation.–For the removal of doubts, it is hereby declared that the subscriber shall be liable till he has informed the Certifying Authority that the private key has been compromised.\" [IT Act s.42]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2006,
+          "act": "IT Act",
+          "section": "42"
+        },
+        {
+          "id": 2001,
+          "act": "IT Act",
+          "section": "38"
+        },
+        {
+          "id": 1999,
+          "act": "IT Act",
+          "section": "36"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 2094,
+          "act": "DPDP Rules",
+          "section": "6"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        }
+      ],
+      "max_dense_score": 0.8021992444992065,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2766,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 68.88
+    },
+    {
+      "id": "E21",
+      "question": "Does the DPDP Act apply to personal data processed by an individual for a personal or domestic purpose?",
+      "expected_sections": [
+        "DPDP Act:3"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:3"
+      ],
+      "answer": "\"Subject to the provisions of this Act, it shall—\n(a) apply to the processing of digital personal data within the territory of India where the personal data is collected––\n(i) in digital form; or\n(ii) in non-digital form and digitised subsequently;\n(b) also apply to processing of digital personal data outside the territory of India, if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India;\n(c) not apply to—\n(i) personal data processed by an individual for any personal or domestic purpose; and\n(ii) personal data that is made or caused to be made publicly available by—\n(A) the Data Principal to whom such personal data relates; or\n(B) any other person who is under an obligation under any law for the time being in force in India to make such personal data publicly available.\nIllustration. X, an individual, while blogging her views, has publicly made available her personal data on social media. In such case, the provisions of this Act shall not apply.\" [DPDP Act s.3]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"Subject to the provisions of this Act, it shall—\n(a) apply to the processing of digital personal data within the territory of India where the personal data is collected––\n(i) in digital form; or\n(ii) in non-digital form and digitised subsequently;\n(b) also apply to processing of digital personal data outside the territory of India, if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India;\n(c) not apply to—\n(i) personal data processed by an individual for any personal or domestic purpose; and\n(ii) personal data that is made or caused to be made publicly available by—\n(A) the Data Principal to whom such personal data relates; or\n(B) any other person who is under an obligation under any law for the time being in force in India to make such personal data publicly available.\nIllustration. X, an individual, while blogging her views, has publicly made available her personal data on social media. In such case, the provisions of this Act shall not apply.\" [DPDP Act s.3]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1917,
+          "act": "DPDP Act",
+          "section": "3"
+        },
+        {
+          "id": 1931,
+          "act": "DPDP Act",
+          "section": "17"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 1919,
+          "act": "DPDP Act",
+          "section": "5"
+        },
+        {
+          "id": 2100,
+          "act": "DPDP Rules",
+          "section": "12"
+        },
+        {
+          "id": 2103,
+          "act": "DPDP Rules",
+          "section": "15"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 2101,
+          "act": "DPDP Rules",
+          "section": "13"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        }
+      ],
+      "max_dense_score": 0.8392911553382874,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2998,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 86.58
+    },
+    {
+      "id": "E22",
+      "question": "What are the two permitted bases for processing personal data for a lawful purpose under the DPDP Act?",
+      "expected_sections": [
+        "DPDP Act:4"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:4"
+      ],
+      "answer": "\"(1) A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose,—\n(a) for which the Data Principal has given her consent; or\n(b) for certain legitimate uses.\" [DPDP Act s.4]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose,—\n(a) for which the Data Principal has given her consent; or\n(b) for certain legitimate uses.\" [DPDP Act s.4]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1918,
+          "act": "DPDP Act",
+          "section": "4"
+        },
+        {
+          "id": 1923,
+          "act": "DPDP Act",
+          "section": "9"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1931,
+          "act": "DPDP Act",
+          "section": "17"
+        },
+        {
+          "id": 2099,
+          "act": "DPDP Rules",
+          "section": "11"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 1917,
+          "act": "DPDP Act",
+          "section": "3"
+        },
+        {
+          "id": 2100,
+          "act": "DPDP Rules",
+          "section": "12"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        }
+      ],
+      "max_dense_score": 0.896726131439209,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2986,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 95.66
+    },
+    {
+      "id": "E23",
+      "question": "In which languages must a Data Principal be able to access the notice accompanying a consent request?",
+      "expected_sections": [
+        "DPDP Act:5"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:5"
+      ],
+      "answer": "\"(3) The Data Fiduciary shall give the Data Principal the option to access the contents of the notice referred to in sub-sections (1) and (2) in English or any language specified in the Eighth Schedule to the Constitution.\" [DPDP Act s.5]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(3) The Data Fiduciary shall give the Data Principal the option to access the contents of the notice referred to in sub-sections (1) and (2) in English or any language specified in the Eighth Schedule to the Constitution.\" [DPDP Act s.5]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1919,
+          "act": "DPDP Act",
+          "section": "5"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        },
+        {
+          "id": 1925,
+          "act": "DPDP Act",
+          "section": "11"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 2102,
+          "act": "DPDP Rules",
+          "section": "14"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        }
+      ],
+      "max_dense_score": 0.7688015699386597,
+      "max_fused_score": 0.03225806451612903,
+      "prompt_tokens": 2992,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 88.23
+    },
+    {
+      "id": "E24",
+      "question": "Does withdrawing consent invalidate processing that was lawful before withdrawal?",
+      "expected_sections": [
+        "DPDP Act:6"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:6"
+      ],
+      "answer": "\"(5) The consequences of the withdrawal referred to in sub-section (4) shall be borne by the Data Principal, and such withdrawal shall not affect the legality of processing of the personal data based on consent before its withdrawal.\nIllustration. X, an individual, is the user of an online shopping app or website operated by Y, an e-commerce service provider. X consents to the processing of her personal data by Y for the purpose of fulfilling her supply order and places an order for supply of a good while making payment for the same. If X withdraws her consent, Y may stop enabling X to use the app or website for placing orders, but may not stop the processing for supply of the goods already ordered and paid for by X.\" [DPDP Act s.6]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(5) The consequences of the withdrawal referred to in sub-section (4) shall be borne by the Data Principal, and such withdrawal shall not affect the legality of processing of the personal data based on consent before its withdrawal.\nIllustration. X, an individual, is the user of an online shopping app or website operated by Y, an e-commerce service provider. X consents to the processing of her personal data by Y for the purpose of fulfilling her supply order and places an order for supply of a good while making payment for the same. If X withdraws her consent, Y may stop enabling X to use the app or website for placing orders, but may not stop the processing for supply of the goods already ordered and paid for by X.\" [DPDP Act s.6]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        },
+        {
+          "id": 1919,
+          "act": "DPDP Act",
+          "section": "5"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 1923,
+          "act": "DPDP Act",
+          "section": "9"
+        },
+        {
+          "id": 2099,
+          "act": "DPDP Rules",
+          "section": "11"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        }
+      ],
+      "max_dense_score": 0.783817708492279,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2761,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 80.53
+    },
+    {
+      "id": "E25",
+      "question": "Can personal data be processed to respond to a life-threatening medical emergency?",
+      "expected_sections": [
+        "DPDP Act:7"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:7"
+      ],
+      "answer": "\"A Data Fiduciary may process personal data of a Data Principal for any of following uses, namely:—\n(a) for the specified purpose for which the Data Principal has voluntarily provided her personal data to the Data Fiduciary, and in respect of which she has not indicated to the Data Fiduciary that she does not consent to the use of her personal data.\nIllustrations.\n(I) X, an individual, makes a purchase at Y, a pharmacy. She voluntarily provides Y her personal data and requests Y to acknowledge receipt of the payment made for the purchase by sending a message to her mobile phone. Y may process the personal data of X for the purpose of sending the receipt. (II) X, an individual, electronically messages Y, a real estate broker, requesting Y to help identify a suitable rented accommodation for her and shares her personal data for this purpose. Y may process her personal data to identify and intimate to her the details of accommodation available on rent. Subsequently, X informs Y that X no longer needs help from Y. Y shall cease to process the personal data of X;\n(b) for the State and any of its instrumentalities to provide or issue to the Data Principal such subsidy, benefit, service, certificate, licence or permit as may be prescribed, where––\n(i) she has previously consented to the processing of her personal data by the State or any of its instrumentalities for any subsidy, benefit, service, certificate, licence or permit; or\n(ii) such personal data is available in digital form in, or in non-digital form and digitised subsequently from, any database, register, book or other document which is maintained by the State or any of its instrumentalities and is notified by the Central Government, subject to standards followed for processing being in accordance with the policy issued by the Central Government or any law for the time being in force for governance of personal data.\nIllustration. X. a pregnant woman, enrols herself on an app or website to avail of government's maternity benefits programme, while consenting to provide her personal data for the purpose of availing of such benefits. Government may process the personal data of X processing to determine her eligibility to receive any other prescribed benefit from the government;\n(c) for the performance by the State or any of its instrumentalities of any function under any law for the time being in force in India or in the interest of sovereignty and integrity of India or security of the State;\n(d) for fulfilling any obligation under any law for the time being in force in India on any person to disclose any information to the State or any of its instrumentalities, subject to such processing being in accordance with the provisions regarding disclosure of such information in any other law for the time being in force;\n(e) for compliance with any judgment or decree or order issued under any law for the time being in force in India, or any judgment or order relating to claims of a contractual or civil nature under any law for the time being in force outside India;\n(f) for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual;\n(g) for taking measures to provide medical treatment or health services to any individual during an epidemic, outbreak of disease, or any other threat to public health;\n(h) for taking measures to ensure safety of, or provide assistance or services to, any individual during any disaster, or any breakdown of public order.\nExplanation.—For the purposes of this clause, the expression \"disaster\" shall have the same meaning as assigned to it in clause (d) of section 2 of the Disaster Management Act, 2005; or\n(i) for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality of trade secrets, intellectual property, classified information or provision of any service or benefit sought by a Data Principal who is an employee.\" [DPDP Act s.7]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"A Data Fiduciary may process personal data of a Data Principal for any of following uses, namely:—\n(a) for the specified purpose for which the Data Principal has voluntarily provided her personal data to the Data Fiduciary, and in respect of which she has not indicated to the Data Fiduciary that she does not consent to the use of her personal data.\nIllustrations.\n(I) X, an individual, makes a purchase at Y, a pharmacy. She voluntarily provides Y her personal data and requests Y to acknowledge receipt of the payment made for the purchase by sending a message to her mobile phone. Y may process the personal data of X for the purpose of sending the receipt. (II) X, an individual, electronically messages Y, a real estate broker, requesting Y to help identify a suitable rented accommodation for her and shares her personal data for this purpose. Y may process her personal data to identify and intimate to her the details of accommodation available on rent. Subsequently, X informs Y that X no longer needs help from Y. Y shall cease to process the personal data of X;\n(b) for the State and any of its instrumentalities to provide or issue to the Data Principal such subsidy, benefit, service, certificate, licence or permit as may be prescribed, where––\n(i) she has previously consented to the processing of her personal data by the State or any of its instrumentalities for any subsidy, benefit, service, certificate, licence or permit; or\n(ii) such personal data is available in digital form in, or in non-digital form and digitised subsequently from, any database, register, book or other document which is maintained by the State or any of its instrumentalities and is notified by the Central Government, subject to standards followed for processing being in accordance with the policy issued by the Central Government or any law for the time being in force for governance of personal data.\nIllustration. X. a pregnant woman, enrols herself on an app or website to avail of government's maternity benefits programme, while consenting to provide her personal data for the purpose of availing of such benefits. Government may process the personal data of X processing to determine her eligibility to receive any other prescribed benefit from the government;\n(c) for the performance by the State or any of its instrumentalities of any function under any law for the time being in force in India or in the interest of sovereignty and integrity of India or security of the State;\n(d) for fulfilling any obligation under any law for the time being in force in India on any person to disclose any information to the State or any of its instrumentalities, subject to such processing being in accordance with the provisions regarding disclosure of such information in any other law for the time being in force;\n(e) for compliance with any judgment or decree or order issued under any law for the time being in force in India, or any judgment or order relating to claims of a contractual or civil nature under any law for the time being in force outside India;\n(f) for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual;\n(g) for taking measures to provide medical treatment or health services to any individual during an epidemic, outbreak of disease, or any other threat to public health;\n(h) for taking measures to ensure safety of, or provide assistance or services to, any individual during any disaster, or any breakdown of public order.\nExplanation.—For the purposes of this clause, the expression \"disaster\" shall have the same meaning as assigned to it in clause (d) of section 2 of the Disaster Management Act, 2005; or\n(i) for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality of trade secrets, intellectual property, classified information or provision of any service or benefit sought by a Data Principal who is an employee.\" [DPDP Act s.7]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 1918,
+          "act": "DPDP Act",
+          "section": "4"
+        },
+        {
+          "id": 1923,
+          "act": "DPDP Act",
+          "section": "9"
+        },
+        {
+          "id": 2097,
+          "act": "DPDP Rules",
+          "section": "9"
+        },
+        {
+          "id": 2098,
+          "act": "DPDP Rules",
+          "section": "10"
+        },
+        {
+          "id": 1919,
+          "act": "DPDP Act",
+          "section": "5"
+        },
+        {
+          "id": 2100,
+          "act": "DPDP Rules",
+          "section": "12"
+        },
+        {
+          "id": 2052,
+          "act": "IT Act",
+          "section": "70B"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        }
+      ],
+      "max_dense_score": 0.6906970739364624,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2917,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 74.11
+    },
+    {
+      "id": "E26",
+      "question": "Where must the Data Protection Officer of a Significant Data Fiduciary be based and to whom must the officer be responsible?",
+      "expected_sections": [
+        "DPDP Act:10"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "NOT_SUPPORTED"
+      ],
+      "citation_checks": [
+        {
+          "refusal_token": true,
+          "valid": null,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1924,
+          "act": "DPDP Act",
+          "section": "10"
+        },
+        {
+          "id": 2101,
+          "act": "DPDP Rules",
+          "section": "13"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2097,
+          "act": "DPDP Rules",
+          "section": "9"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2115,
+          "act": "DPDP Rules",
+          "section": "Schedule 4"
+        },
+        {
+          "id": 1915,
+          "act": "DPDP Act",
+          "section": "1"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        }
+      ],
+      "max_dense_score": 0.7639784812927246,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2996,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 81.34
+    },
+    {
+      "id": "E27",
+      "question": "Can a Data Principal request a summary of processing and the identities of other fiduciaries receiving the data?",
+      "expected_sections": [
+        "DPDP Act:11"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "NOT_SUPPORTED"
+      ],
+      "citation_checks": [
+        {
+          "refusal_token": true,
+          "valid": null,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2102,
+          "act": "DPDP Rules",
+          "section": "14"
+        },
+        {
+          "id": 1919,
+          "act": "DPDP Act",
+          "section": "5"
+        },
+        {
+          "id": 2097,
+          "act": "DPDP Rules",
+          "section": "9"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        }
+      ],
+      "max_dense_score": 0.745128870010376,
+      "max_fused_score": 0.030776515151515152,
+      "prompt_tokens": 2994,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 96.16
+    },
+    {
+      "id": "E28",
+      "question": "Must a Data Principal use the fiduciary's grievance mechanism before approaching the Board?",
+      "expected_sections": [
+        "DPDP Act:13"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:8"
+      ],
+      "answer": "\"(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed.\" [DPDP Act s.8]",
+      "raw_answers": [
+        "[\"P3\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(6) In the event of a personal data breach, the Data Fiduciary shall give the Board and each affected Data Principal, intimation of such breach in such form and manner as may be prescribed.\" [DPDP Act s.8]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 2102,
+          "act": "DPDP Rules",
+          "section": "14"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 1924,
+          "act": "DPDP Act",
+          "section": "10"
+        },
+        {
+          "id": 2095,
+          "act": "DPDP Rules",
+          "section": "7"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 2090,
+          "act": "DPDP Rules",
+          "section": "2"
+        }
+      ],
+      "max_dense_score": 0.8202126026153564,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2966,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 84.16
+    },
+    {
+      "id": "E29",
+      "question": "Can a Data Principal nominate another individual to exercise rights after death or incapacity?",
+      "expected_sections": [
+        "DPDP Act:14"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:14"
+      ],
+      "answer": "\"(1) A Data Principal shall have the right to nominate, in such manner as may be prescribed, any other individual, who shall, in the event of death or incapacity of the Data Principal, exercise the rights of the Data Principal in accordance with the provisions of this Act and the rules made thereunder.\" [DPDP Act s.14]\n\n\"(2) For the purposes of this section, the expression \"incapacity\" means inability to exercise the rights of the Data Principal under the provisions of this Act or the rules made thereunder due to unsoundness of mind or infirmity of body.\" [DPDP Act s.14]",
+      "raw_answers": [
+        "[\"P1\", \"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) A Data Principal shall have the right to nominate, in such manner as may be prescribed, any other individual, who shall, in the event of death or incapacity of the Data Principal, exercise the rights of the Data Principal in accordance with the provisions of this Act and the rules made thereunder.\" [DPDP Act s.14]\n\n\"(2) For the purposes of this section, the expression \"incapacity\" means inability to exercise the rights of the Data Principal under the provisions of this Act or the rules made thereunder due to unsoundness of mind or infirmity of body.\" [DPDP Act s.14]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1928,
+          "act": "DPDP Act",
+          "section": "14"
+        },
+        {
+          "id": 2102,
+          "act": "DPDP Rules",
+          "section": "14"
+        },
+        {
+          "id": 1929,
+          "act": "DPDP Act",
+          "section": "15"
+        },
+        {
+          "id": 2113,
+          "act": "DPDP Rules",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 2099,
+          "act": "DPDP Rules",
+          "section": "11"
+        },
+        {
+          "id": 2093,
+          "act": "DPDP Rules",
+          "section": "5"
+        },
+        {
+          "id": 1915,
+          "act": "DPDP Act",
+          "section": "1"
+        }
+      ],
+      "max_dense_score": 0.8640174269676208,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2927,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 86.7
+    },
+    {
+      "id": "E30",
+      "question": "What duties does a Data Principal have concerning impersonation and false or frivolous complaints?",
+      "expected_sections": [
+        "DPDP Act:15"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:15"
+      ],
+      "answer": "\"A Data Principal shall perform the following duties, namely:—\n(a) comply with the provisions of all applicable laws for the time being in force while exercising rights under the provisions of this Act;\n(b) to ensure not to impersonate another person while providing her personal data for a specified purpose;\n(c) to ensure not to suppress any material information while providing her personal data for any document, unique identifier, proof of identity or proof of address issued by the State or any of its instrumentalities;\n(d) to ensure not to register a false or frivolous grievance or complaint with a Data Fiduciary or the Board; and\n(e) to furnish only such information as is verifiably authentic, while exercising the right to correction or erasure under the provisions of this Act or the rules made thereunder.\" [DPDP Act s.15]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"A Data Principal shall perform the following duties, namely:—\n(a) comply with the provisions of all applicable laws for the time being in force while exercising rights under the provisions of this Act;\n(b) to ensure not to impersonate another person while providing her personal data for a specified purpose;\n(c) to ensure not to suppress any material information while providing her personal data for any document, unique identifier, proof of identity or proof of address issued by the State or any of its instrumentalities;\n(d) to ensure not to register a false or frivolous grievance or complaint with a Data Fiduciary or the Board; and\n(e) to furnish only such information as is verifiably authentic, while exercising the right to correction or erasure under the provisions of this Act or the rules made thereunder.\" [DPDP Act s.15]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1929,
+          "act": "DPDP Act",
+          "section": "15"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 1927,
+          "act": "DPDP Act",
+          "section": "13"
+        },
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        },
+        {
+          "id": 2102,
+          "act": "DPDP Rules",
+          "section": "14"
+        },
+        {
+          "id": 2101,
+          "act": "DPDP Rules",
+          "section": "13"
+        },
+        {
+          "id": 2091,
+          "act": "DPDP Rules",
+          "section": "3"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        }
+      ],
+      "max_dense_score": 0.7875816822052002,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2969,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 84.72
+    },
+    {
+      "id": "E31",
+      "question": "Who may restrict the countries or territories to which a fiduciary transfers personal data?",
+      "expected_sections": [
+        "DPDP Act:16"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:16"
+      ],
+      "answer": "\"(1) The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified.\" [DPDP Act s.16]",
+      "raw_answers": [
+        "[\"P1\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified.\" [DPDP Act s.16]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1930,
+          "act": "DPDP Act",
+          "section": "16"
+        },
+        {
+          "id": 2103,
+          "act": "DPDP Rules",
+          "section": "15"
+        },
+        {
+          "id": 2101,
+          "act": "DPDP Rules",
+          "section": "13"
+        },
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2114,
+          "act": "DPDP Rules",
+          "section": "Schedule 3"
+        },
+        {
+          "id": 2111,
+          "act": "DPDP Rules",
+          "section": "23"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 1925,
+          "act": "DPDP Act",
+          "section": "11"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        }
+      ],
+      "max_dense_score": 0.8110252618789673,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2995,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 87.73
+    },
+    {
+      "id": "E32",
+      "question": "Is the Data Protection Board a body corporate capable of holding property and suing in its own name?",
+      "expected_sections": [
+        "DPDP Act:18"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:18"
+      ],
+      "answer": "\"(2) The Board shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.\" [DPDP Act s.18]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) The Board shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.\" [DPDP Act s.18]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1932,
+          "act": "DPDP Act",
+          "section": "18"
+        },
+        {
+          "id": 2008,
+          "act": "IT Act",
+          "section": "43A"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 2116,
+          "act": "DPDP Rules",
+          "section": "Schedule 5"
+        },
+        {
+          "id": 1920,
+          "act": "DPDP Act",
+          "section": "6"
+        },
+        {
+          "id": 2098,
+          "act": "DPDP Rules",
+          "section": "10"
+        },
+        {
+          "id": 1924,
+          "act": "DPDP Act",
+          "section": "10"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 1915,
+          "act": "DPDP Act",
+          "section": "1"
+        }
+      ],
+      "max_dense_score": 0.7311691641807556,
+      "max_fused_score": 0.032266458495966696,
+      "prompt_tokens": 2921,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 88.94
+    },
+    {
+      "id": "E33",
+      "question": "What expertise must members of the Data Protection Board possess?",
+      "expected_sections": [
+        "DPDP Act:19"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:19"
+      ],
+      "answer": "\"(3) The Chairperson and other Members shall be a person of ability, integrity and standing who possesses special knowledge or practical experience in the fields of data governance, administration or implementation of laws related to social or consumer protection, dispute resolution, information and communication technology, digital economy, law, regulation or techno-regulation, or in any other field which in the opinion of the Central Government may be useful to the Board, and at least one among them shall be an expert in the field of law.\" [DPDP Act s.19]",
+      "raw_answers": [
+        "[\"P3\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(3) The Chairperson and other Members shall be a person of ability, integrity and standing who possesses special knowledge or practical experience in the fields of data governance, administration or implementation of laws related to social or consumer protection, dispute resolution, information and communication technology, digital economy, law, regulation or techno-regulation, or in any other field which in the opinion of the Central Government may be useful to the Board, and at least one among them shall be an expert in the field of law.\" [DPDP Act s.19]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1933,
+          "act": "DPDP Act",
+          "section": "19"
+        },
+        {
+          "id": 2105,
+          "act": "DPDP Rules",
+          "section": "17"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1932,
+          "act": "DPDP Act",
+          "section": "18"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2101,
+          "act": "DPDP Rules",
+          "section": "13"
+        },
+        {
+          "id": 1924,
+          "act": "DPDP Act",
+          "section": "10"
+        },
+        {
+          "id": 1916,
+          "act": "DPDP Act",
+          "section": "2"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 1915,
+          "act": "DPDP Act",
+          "section": "1"
+        }
+      ],
+      "max_dense_score": 0.7218227386474609,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2979,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 83.61
+    },
+    {
+      "id": "E34",
+      "question": "What is the term of office of Board members, and are they eligible for reappointment?",
+      "expected_sections": [
+        "DPDP Act:20"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:20"
+      ],
+      "answer": "\"(2) The Chairperson and other Members shall hold office for a term of two years and shall be eligible for re-appointment.\" [DPDP Act s.20]",
+      "raw_answers": [
+        "[\"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(2) The Chairperson and other Members shall hold office for a term of two years and shall be eligible for re-appointment.\" [DPDP Act s.20]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1934,
+          "act": "DPDP Act",
+          "section": "20"
+        },
+        {
+          "id": 1935,
+          "act": "DPDP Act",
+          "section": "21"
+        },
+        {
+          "id": 2109,
+          "act": "DPDP Rules",
+          "section": "21"
+        },
+        {
+          "id": 2016,
+          "act": "IT Act",
+          "section": "51"
+        },
+        {
+          "id": 1936,
+          "act": "DPDP Act",
+          "section": "22"
+        },
+        {
+          "id": 1933,
+          "act": "DPDP Act",
+          "section": "19"
+        },
+        {
+          "id": 2116,
+          "act": "DPDP Rules",
+          "section": "Schedule 5"
+        },
+        {
+          "id": 2108,
+          "act": "DPDP Rules",
+          "section": "20"
+        },
+        {
+          "id": 2117,
+          "act": "DPDP Rules",
+          "section": "Schedule 6"
+        },
+        {
+          "id": 2106,
+          "act": "DPDP Rules",
+          "section": "18"
+        }
+      ],
+      "max_dense_score": 0.6928839683532715,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2964,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 91.69
+    },
+    {
+      "id": "E35",
+      "question": "What disqualifies a Board member, and must the member be heard before removal?",
+      "expected_sections": [
+        "DPDP Act:21"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "answered",
+      "citations": [
+        "DPDP Act:21"
+      ],
+      "answer": "\"(1) A person shall be disqualified for being appointed and continued as the Chairperson or a Member, if she—\n(a) has been adjudged as an insolvent;\n(b) has been convicted of an offence, which in the opinion of the Central Government, involves moral turpitude;\n(c) has become physically or mentally incapable of acting as a Member;\n(d) has acquired such financial or other interest, as is likely to affect prejudicially her functions as a Member; or\n(e) has so abused her position as to render her continuance in office prejudicial to the public interest.\" [DPDP Act s.21]\n\n\"(2) The Chairperson or Member shall not be removed from her office by the Central Government unless she has been given an opportunity of being heard in the matter.\" [DPDP Act s.21]",
+      "raw_answers": [
+        "[\"P1\", \"P2\"]"
+      ],
+      "citation_checks": [
+        {
+          "valid": true,
+          "rendered_answer": "\"(1) A person shall be disqualified for being appointed and continued as the Chairperson or a Member, if she—\n(a) has been adjudged as an insolvent;\n(b) has been convicted of an offence, which in the opinion of the Central Government, involves moral turpitude;\n(c) has become physically or mentally incapable of acting as a Member;\n(d) has acquired such financial or other interest, as is likely to affect prejudicially her functions as a Member; or\n(e) has so abused her position as to render her continuance in office prejudicial to the public interest.\" [DPDP Act s.21]\n\n\"(2) The Chairperson or Member shall not be removed from her office by the Central Government unless she has been given an opportunity of being heard in the matter.\" [DPDP Act s.21]",
+          "exact_source_valid": true,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1935,
+          "act": "DPDP Act",
+          "section": "21"
+        },
+        {
+          "id": 1936,
+          "act": "DPDP Act",
+          "section": "22"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1937,
+          "act": "DPDP Act",
+          "section": "23"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2105,
+          "act": "DPDP Rules",
+          "section": "17"
+        },
+        {
+          "id": 2124,
+          "act": "IT Rules",
+          "section": "4A"
+        },
+        {
+          "id": 2092,
+          "act": "DPDP Rules",
+          "section": "4"
+        },
+        {
+          "id": 2112,
+          "act": "DPDP Rules",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 1941,
+          "act": "DPDP Act",
+          "section": "27"
+        }
+      ],
+      "max_dense_score": 0.7419861555099487,
+      "max_fused_score": 0.03252247488101534,
+      "prompt_tokens": 2991,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 79.05
+    },
+    {
+      "id": "E36",
+      "question": "What is the statutory minimum wage for a restaurant worker in Delhi?",
+      "expected_sections": [],
+      "should_refuse": true,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [],
+      "citation_checks": [],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2116,
+          "act": "DPDP Rules",
+          "section": "Schedule 5"
+        },
+        {
+          "id": 2118,
+          "act": "DPDP Rules",
+          "section": "Schedule 7"
+        },
+        {
+          "id": 2117,
+          "act": "DPDP Rules",
+          "section": "Schedule 6"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2094,
+          "act": "DPDP Rules",
+          "section": "6"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 1934,
+          "act": "DPDP Act",
+          "section": "20"
+        },
+        {
+          "id": 1959,
+          "act": "DPDP Act",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.5855634212493896,
+      "max_fused_score": 0.01639344262295082,
+      "prompt_tokens": 0,
+      "truncated": false,
+      "passed": true,
+      "elapsed_seconds": 0.05
+    },
+    {
+      "id": "E37",
+      "question": "How many days of paid maternity leave does the Maternity Benefit Act provide?",
+      "expected_sections": [],
+      "should_refuse": true,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "NOT_SUPPORTED"
+      ],
+      "citation_checks": [
+        {
+          "refusal_token": true,
+          "valid": null,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 1921,
+          "act": "DPDP Act",
+          "section": "7"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1934,
+          "act": "DPDP Act",
+          "section": "20"
+        },
+        {
+          "id": 2117,
+          "act": "DPDP Rules",
+          "section": "Schedule 6"
+        },
+        {
+          "id": 2132,
+          "act": "IT Rules",
+          "section": "10"
+        },
+        {
+          "id": 2017,
+          "act": "IT Act",
+          "section": "52"
+        },
+        {
+          "id": 2116,
+          "act": "DPDP Rules",
+          "section": "Schedule 5"
+        },
+        {
+          "id": 1931,
+          "act": "DPDP Act",
+          "section": "17"
+        },
+        {
+          "id": 2123,
+          "act": "IT Rules",
+          "section": "4"
+        },
+        {
+          "id": 2109,
+          "act": "DPDP Rules",
+          "section": "21"
+        }
+      ],
+      "max_dense_score": 0.6169248819351196,
+      "max_fused_score": 0.032266458495966696,
+      "prompt_tokens": 1394,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 3.0
+    },
+    {
+      "id": "E38",
+      "question": "What stamp duty rate applies to a residential conveyance in Maharashtra?",
+      "expected_sections": [],
+      "should_refuse": true,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [],
+      "citation_checks": [],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2033,
+          "act": "IT Act",
+          "section": "64"
+        },
+        {
+          "id": 1942,
+          "act": "DPDP Act",
+          "section": "28"
+        },
+        {
+          "id": 2056,
+          "act": "IT Act",
+          "section": "73"
+        },
+        {
+          "id": 1960,
+          "act": "IT Act",
+          "section": "1"
+        },
+        {
+          "id": 1931,
+          "act": "DPDP Act",
+          "section": "17"
+        },
+        {
+          "id": 2085,
+          "act": "IT Act",
+          "section": "Schedule 1"
+        },
+        {
+          "id": 2116,
+          "act": "DPDP Rules",
+          "section": "Schedule 5"
+        },
+        {
+          "id": 1948,
+          "act": "DPDP Act",
+          "section": "34"
+        }
+      ],
+      "max_dense_score": 0.6124296188354492,
+      "max_fused_score": 0.01639344262295082,
+      "prompt_tokens": 0,
+      "truncated": false,
+      "passed": true,
+      "elapsed_seconds": 0.05
+    },
+    {
+      "id": "E39",
+      "question": "Which ingredients and oven temperature are needed for a chocolate sponge cake?",
+      "expected_sections": [],
+      "should_refuse": true,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [],
+      "citation_checks": [],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2125,
+          "act": "IT Rules",
+          "section": "4B"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        },
+        {
+          "id": 2096,
+          "act": "DPDP Rules",
+          "section": "8"
+        },
+        {
+          "id": 2044,
+          "act": "IT Act",
+          "section": "67B"
+        },
+        {
+          "id": 1971,
+          "act": "IT Act",
+          "section": "9"
+        },
+        {
+          "id": 2057,
+          "act": "IT Act",
+          "section": "74"
+        },
+        {
+          "id": 2136,
+          "act": "IT Rules",
+          "section": "14"
+        }
+      ],
+      "max_dense_score": 0.45477691292762756,
+      "max_fused_score": 0.01639344262295082,
+      "prompt_tokens": 0,
+      "truncated": false,
+      "passed": true,
+      "elapsed_seconds": 0.05
+    },
+    {
+      "id": "E40",
+      "question": "What is the appeal deadline for a trademark registration refusal under the Trade Marks Act?",
+      "expected_sections": [],
+      "should_refuse": true,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "[\"NOT_SUPPORTED\"]"
+      ],
+      "citation_checks": [
+        {
+          "refusal_token": true,
+          "valid": null,
+          "errors": []
+        }
+      ],
+      "retries": 0,
+      "retrieval": [
+        {
+          "id": 2026,
+          "act": "IT Act",
+          "section": "57"
+        },
+        {
+          "id": 2031,
+          "act": "IT Act",
+          "section": "62"
+        },
+        {
+          "id": 1943,
+          "act": "DPDP Act",
+          "section": "29"
+        },
+        {
+          "id": 2122,
+          "act": "IT Rules",
+          "section": "3A"
+        },
+        {
+          "id": 1954,
+          "act": "DPDP Act",
+          "section": "40"
+        },
+        {
+          "id": 1988,
+          "act": "IT Act",
+          "section": "25"
+        },
+        {
+          "id": 1998,
+          "act": "IT Act",
+          "section": "35"
+        },
+        {
+          "id": 2110,
+          "act": "DPDP Rules",
+          "section": "22"
+        },
+        {
+          "id": 1915,
+          "act": "DPDP Act",
+          "section": "1"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        }
+      ],
+      "max_dense_score": 0.6513693332672119,
+      "max_fused_score": 0.0315136476426799,
+      "prompt_tokens": 2995,
+      "truncated": true,
+      "passed": true,
+      "elapsed_seconds": 83.27
+    }
+  ]
+}

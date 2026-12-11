@@ -1,0 +1,5 @@
+{% extends 'base.html' %}{% block title %}Sign in{% endblock %}{% block content %}
+<div style="max-width:440px;margin:50px auto"><div class="eyebrow">Private research workspace</div><h1>Welcome back.</h1><p class="muted">Sign in to keep your research organised by matter.</p>
+{% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+<form method="post" class="panel"><input type="hidden" name="csrf_token" value="{{ csrf(request) }}"><label for="username">Username</label><input id="username" name="username" autocomplete="username" maxlength="80" required><label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" maxlength="256" required><button style="margin-top:20px">Sign in</button></form>
+<p class="muted">First installation? Create your account with the administrator setup command in the README.</p></div>{% endblock %}

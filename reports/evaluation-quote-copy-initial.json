@@ -1,0 +1,201 @@
+{
+  "model": "qwen2.5-legal",
+  "profile": {
+    "max_prompt_tokens": 3000,
+    "max_section_chars": 1200,
+    "max_output_tokens": 256,
+    "embedding": "BAAI/bge-small-en-v1.5",
+    "reranker": "cross-encoder/ms-marco-MiniLM-L6-v2",
+    "min_dense_score": 0.5,
+    "min_fused_score": 0.018,
+    "extractive_answers": true
+  },
+  "run_id": 1,
+  "status": "interrupted",
+  "results": [
+    {
+      "id": "E01",
+      "question": "What cryptographic system and hash function does the IT Act use to authenticate an electronic record?",
+      "expected_sections": [
+        "IT Act:3"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "\"/authentication of electronic records\n3. Authentication of the electronic record\n(1) Subject to the provisions of this section any subscriber may authenticate an electronic record by affixing his digital signature.\n(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.\n(3) Any person by the use of a public key of the subscriber can verify the electronic record.\n(4) The private key and the public key are unique to the subscriber and constitute a functioning key pair.\" [IT Act s.3]",
+        "\"Not_supported\""
+      ],
+      "citation_checks": [
+        {
+          "valid": false,
+          "citation_valid": true,
+          "exact_source_valid": false,
+          "errors": [
+            "A quoted passage does not exactly match its cited source. Copy the source wording without changing any amount or condition."
+          ]
+        },
+        {
+          "refusal_token": true,
+          "valid": null,
+          "errors": []
+        }
+      ],
+      "retries": 1,
+      "retrieval": [
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 1961,
+          "act": "IT Act",
+          "section": "2"
+        },
+        {
+          "id": 1966,
+          "act": "IT Act",
+          "section": "6"
+        },
+        {
+          "id": 2107,
+          "act": "DPDP Rules",
+          "section": "19"
+        },
+        {
+          "id": 1937,
+          "act": "DPDP Act",
+          "section": "23"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 2120,
+          "act": "IT Rules",
+          "section": "2"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.8439676761627197,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2911,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 136.97
+    },
+    {
+      "id": "E02",
+      "question": "Which features make an electronic authentication technique reliable under the IT Act?",
+      "expected_sections": [
+        "IT Act:3A"
+      ],
+      "should_refuse": false,
+      "model": "qwen2.5-legal",
+      "status": "refused",
+      "citations": [],
+      "answer": "Not found in the loaded Acts",
+      "raw_answers": [
+        "\" For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if\u00e2\u20ac\u201d\n(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\n(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\n(c) any alteration to the electronic signature made after affixing such signature is detectable;\n(d) any alteration to the information made after its authentication by electronic signature is detectable; \"\ns.87(2)",
+        "\" For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if\u00e2\u20ac\u201d\n(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;\n(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;\n(c) any alteration to the electronic signature made after affixing such signature is detectable;\n(d) any alteration to the information made after its authentication by electronic signature is detectable; \"\n[IT Act s.87(2)]"
+      ],
+      "citation_checks": [
+        {
+          "valid": false,
+          "citation_valid": false,
+          "exact_source_valid": false,
+          "errors": [
+            "Answer did not cite any section numbers in required format, e.g. [IT Act s.43A] or [DPDP Act s.8]."
+          ]
+        },
+        {
+          "valid": false,
+          "citation_valid": true,
+          "exact_source_valid": false,
+          "errors": [
+            "A quoted passage does not exactly match its cited source. Copy the source wording without changing any amount or condition."
+          ]
+        }
+      ],
+      "retries": 1,
+      "retrieval": [
+        {
+          "id": 1963,
+          "act": "IT Act",
+          "section": "3A"
+        },
+        {
+          "id": 2077,
+          "act": "IT Act",
+          "section": "87"
+        },
+        {
+          "id": 1962,
+          "act": "IT Act",
+          "section": "3"
+        },
+        {
+          "id": 1993,
+          "act": "IT Act",
+          "section": "30"
+        },
+        {
+          "id": 2121,
+          "act": "IT Rules",
+          "section": "3"
+        },
+        {
+          "id": 1954,
+          "act": "DPDP Act",
+          "section": "40"
+        },
+        {
+          "id": 1922,
+          "act": "DPDP Act",
+          "section": "8"
+        },
+        {
+          "id": 2141,
+          "act": "IT Rules",
+          "section": "19"
+        },
+        {
+          "id": 2086,
+          "act": "IT Act",
+          "section": "Schedule 2"
+        },
+        {
+          "id": 2142,
+          "act": "IT Rules",
+          "section": "Schedule"
+        }
+      ],
+      "max_dense_score": 0.7664258480072021,
+      "max_fused_score": 0.03278688524590164,
+      "prompt_tokens": 2814,
+      "truncated": true,
+      "passed": false,
+      "elapsed_seconds": 170.2
+    }
+  ],
+  "reason": "Stopped to repair generic source-copy errors; no evaluation question or expected reference was changed."
+}

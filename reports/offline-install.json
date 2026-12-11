@@ -1,0 +1,6 @@
+{
+  "exit_code": 0,
+  "elapsed_seconds": 352.94,
+  "network_disabled": true,
+  "environment": "Fresh extraction and isolated venv in Windows TEMP; no package/model network access; same underlying Windows machine, not an independently provisioned PC."
+}

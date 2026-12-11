@@ -1,0 +1,101 @@
+[
+  {
+    "id": "IN_08",
+    "model": "qwen2.5-legal",
+    "question": "How big can the fine get if a company fails to stop a data leak under the new privacy law?",
+    "retrieved": [
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2095,
+        "act": "DPDP Rules",
+        "section": "7"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 1941,
+        "act": "DPDP Act",
+        "section": "27"
+      },
+      {
+        "id": 1923,
+        "act": "DPDP Act",
+        "section": "9"
+      },
+      {
+        "id": 1951,
+        "act": "DPDP Act",
+        "section": "37"
+      }
+    ],
+    "raw_answers": [
+      "\"THE SCHEDULE (See section 33(1))\n1. Breach in observing the obligation of Data Fiduciary to take reasonable security safeguards to prevent personal data breach under sub-section (5) of section 8. — Penalty: May extend to two hundred and fifty crore rupees.\" [DPDP Act Schedule]",
+      "\"1. Breach in observing the obligation of Data Fiduciary to take reasonable security safeguards to prevent personal data breach under sub-section (5) of section 8. — Penalty: May extend to two hundred and fifty crore rupees.\" [DPDP Act Schedule]"
+    ],
+    "citation_checks": [
+      {
+        "valid": false,
+        "errors": [
+          "Quote the complete relevant penalty-table row, including the breach and its amount, exactly as supplied."
+        ],
+        "citations": [
+          {
+            "act_code": "DPDP Act",
+            "section_number": "Schedule",
+            "title": "THE SCHEDULE (Penalties under Section 33(1))",
+            "anchor_id": "sec-dpdp-act-schedule",
+            "label": "[DPDP Act Schedule]"
+          }
+        ]
+      },
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "DPDP Act",
+            "section_number": "Schedule",
+            "title": "THE SCHEDULE (Penalties under Section 33(1))",
+            "anchor_id": "sec-dpdp-act-schedule",
+            "label": "[DPDP Act Schedule]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2895,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "reason": "Citation validation failed",
+    "elapsed_seconds": 137.48,
+    "expected_status": "answered"
+  }
+]

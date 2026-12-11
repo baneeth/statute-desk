@@ -1,0 +1,174 @@
+[
+  {
+    "id": "IN_01",
+    "model": "qwen2.5-legal-cpu",
+    "question": "If a company leaks my sensitive medical or bank records because of bad security, can I get money from them?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 2037,
+        "act": "IT Act",
+        "section": "66B"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1921,
+        "act": "DPDP Act",
+        "section": "7"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2112,
+        "act": "DPDP Rules",
+        "section": "Schedule 1"
+      },
+      {
+        "id": 2123,
+        "act": "IT Rules",
+        "section": "4"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2096,
+        "act": "DPDP Rules",
+        "section": "8"
+      }
+    ],
+    "raw_answers": [
+      "NOT_SUPPORTED\n\nThe evidence provided does not address the specific scenario of a company leaking sensitive medical or bank records due to bad security. The IT Act and DPDP Act do not cover liability for breaches of security that result in the leakage of personal data."
+    ],
+    "citation_checks": [],
+    "status": "refused",
+    "prompt_tokens": 3366,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "reason": "NOT_SUPPORTED",
+    "elapsed_seconds": 41.8,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_05",
+    "model": "qwen2.5-legal-cpu",
+    "question": "Can I ask a company to delete or fix wrong personal info they hold about me?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 1926,
+        "act": "DPDP Act",
+        "section": "12"
+      },
+      {
+        "id": 2096,
+        "act": "DPDP Rules",
+        "section": "8"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 2075,
+        "act": "IT Act",
+        "section": "85"
+      },
+      {
+        "id": 2097,
+        "act": "DPDP Rules",
+        "section": "9"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 2098,
+        "act": "DPDP Rules",
+        "section": "10"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2118,
+        "act": "DPDP Rules",
+        "section": "Schedule 7"
+      }
+    ],
+    "raw_answers": [
+      "Yes, a Data Principal can ask a Data Fiduciary to delete or correct wrong personal data. [IT Act s.43A], [DPDP Act s.12], [DPDP Rules r.8], and [DPDP Rules r.9] support this. [IT Act s.43A] states that a body corporate is liable to pay damages for wrongful loss or gain caused by negligence. [DPDP Act s.12] allows a Data Principal to correct, complete, update, or erase personal data for processing with consent. [DPDP Rules r.8] requires retention of data and logs for at least one year, and [DPDP Rules r.9] mandates prominent publication of contact information for the Data Protection Officer."
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "IT Act",
+            "section_number": "43A",
+            "title": "Compensation for failure to protect data",
+            "anchor_id": "sec-it-act-43a",
+            "label": "[IT Act s.43A]"
+          },
+          {
+            "act_code": "DPDP Act",
+            "section_number": "12",
+            "title": "Right to correction and erasure of personal data",
+            "anchor_id": "sec-dpdp-act-12",
+            "label": "[DPDP Act s.12]"
+          },
+          {
+            "act_code": "DPDP Rules",
+            "section_number": "8",
+            "title": "Time period for specified purpose to be deemed as no longer being served",
+            "anchor_id": "sec-dpdp-rules-8",
+            "label": "[DPDP Rules r.8]"
+          },
+          {
+            "act_code": "DPDP Rules",
+            "section_number": "9",
+            "title": "Contact information of person to answer questions about processing",
+            "anchor_id": "sec-dpdp-rules-9",
+            "label": "[DPDP Rules r.9]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 3187,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "elapsed_seconds": 44.7,
+    "expected_status": "answered"
+  }
+]

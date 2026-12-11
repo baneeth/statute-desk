@@ -1,0 +1,5 @@
+{
+  "tested_candidate_sha256": "a6470a8288f21dd16318e2f40829bde00195d7f31fd83f0d8de1238fdaaeadd7",
+  "application_and_template_differences": [],
+  "explanation": "Release rebuilt to add documentation and completed evidence. Application and templates match the isolated installed candidate."
+}

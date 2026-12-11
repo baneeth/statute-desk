@@ -1,0 +1,9 @@
+{
+  "question": "How big can the fine get if a company fails to stop a data leak under the new privacy law?",
+  "raw_answer": "The fine for failing to stop a data leak can extend up to two hundred crore rupees if the breach involves the obligations of a Data Fiduciary under section 8(5) of the DPDP Act [DPDP Act s.33(1), DPDP Act Schedule].",
+  "citation_valid": true,
+  "errors": [],
+  "refused": false,
+  "elapsed_seconds": 101.52,
+  "prompt_tokens": 2216
+}

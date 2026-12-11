@@ -1,0 +1,581 @@
+E01: What cryptographic system and hash function does the IT Act use to authenticate an electronic record?
+Expected: IT Act:3
+
+3. Authentication of electronic records
+(1) Subject to the provisions of this section any subscriber may authenticate an electronic record by affixing his digital signature.
+(2) The authentication of the electronic record shall be effected by the use of asymmetric crypto system and hash function which envelop and transform the initial electronic record into another electronic record.
+Explanation.–For the purposes of this sub-section, "hash function" means an algorithm mapping or translation of one sequence of bits into another, generally smaller, set known as "hash result" such that an electronic record yields the same hash result every time the algorithm is executed with the same electronic record as its input making it computationally infeasible–
+(a) to derive or reconstruct the original electronic record from the hash result produced by the algorithm;
+(b) that two electronic records can produce the same hash result using the algorithm.
+(3) Any person by the use of a public key of the subscriber can verify the electronic record.
+(4) The private key and the public key are unique to the subscriber and constitute a functioning key pair.
+
+
+========================================================================
+
+
+E02: Which features make an electronic authentication technique reliable under the IT Act?
+Expected: IT Act:3A
+
+3A. Electronic signature
+(1) Notwithstanding anything contained in section 3, but subject to the provisions of sub-section (2), a subscriber may authenticate any electronic record by such electronic signature or electronic authentication technique which—
+(a) is considered reliable; and
+(b) may be specified in the Second Schedule.
+(2) For the purposes of this section any electronic signature or electronic authentication technique shall be considered reliable if—
+(a) the signature creation data or the authentication data are, within the context in which they are used, linked to the signatory or, as the case may be, the authenticator and to no other person;
+(b) the signature creation data or the authentication data were, at the time of signing, under the control of the signatory or, as the case may be, the authenticator and of no other person;
+(c) any alteration to the electronic signature made after affixing such signature is detectable;
+(d) any alteration to the information made after its authentication by electronic signature is detectable; and
+(e) it fulfils such other conditions which may be prescribed.
+(3) The Central Government may prescribe the procedure for the purpose of ascertaining whether electronic signature is that of the person by whom it is purported to have been affixed or authenticated.
+(4) The Central Government may, by notification in the Official Gazette, add to or omit any electronic signature or electronic authentication technique and the procedure for affixing such signature from the Second Schedule:
+Provided that no electronic signature or authentication technique shall be specified in the Second Schedule unless such signature or technique is reliable.
+(5) Every notification issued under sub-section (4) shall be laid before each House of Parliament.
+
+
+========================================================================
+
+
+E03: What accessibility condition must an electronic record satisfy to meet a legal requirement for written information?
+Expected: IT Act:4
+
+4. Legal recognition of electronic records
+Where any law provides that information or any other matter shall be in writing or in the typewritten or printed form, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied if such information or matter is–
+(a) rendered or made available in an electronic form; and
+(b) accessible so as to be usable for a subsequent reference.
+
+
+========================================================================
+
+
+E04: How can an electronic signature satisfy a legal requirement that a document bear a person's signature?
+Expected: IT Act:5
+
+5. Legal recognition of electronic signatures
+Where any law provides that information or any other matter shall be authenticated by affixing the signature or any document shall be signed or bear the signature of any person, then, notwithstanding anything contained in such law, such requirement shall be deemed to have been satisfied, if such information or matter is authenticated by means of electronic signature affixed in such manner as may be prescribed by the Central Government.
+Explanation.–For the purposes of this section, "signed", with its grammatical variations and cognate expressions, shall, with reference to a person, mean affixing of his hand written signature or any mark on any document and the expression "signature" shall be construed accordingly.
+
+
+========================================================================
+
+
+E05: Can government filings, licence grants and fee payments use prescribed electronic forms?
+Expected: IT Act:6
+
+6. Use of electronic records and electronic signatures in Government and its agencies
+(1) Where any law provides for—
+(a) the filing of any form, application or any other document with any office, authority, body or agency owned or controlled by the appropriate Government in a particular manner;
+(b) the issue or grant of any licence, permit, sanction or approval by whatever name called in a particular manner;
+(c) the receipt or payment of money in a particular manner, then, notwithstanding anything contained in any other law for the time being in force, such requirement shall be deemed to have been satisfied if such filing, issue, grant, receipt or payment, as the case may be, is effected by means of such electronic form as may be prescribed by the appropriate Government.
+(2) The appropriate Government may, for the purposes of sub-section (1), by rules, prescribe—
+(a) the manner and format in which such electronic records shall be filed, created or issued;
+(b) the manner or method of payment of any fee or charges for filing, creation or issue any electronic record under clause (a).
+
+
+========================================================================
+
+
+E06: What information about origin, destination and dispatch must be kept when retaining an electronic record?
+Expected: IT Act:7
+
+7. Retention of electronic records
+(1) Where any law provides that documents, records or information shall be retained for any specific period, then, that requirement shall be deemed to have been satisfied if such documents, records or information are retained in the electronic form, if—
+(a) the information contained therein remains accessible so as to be usable for a subsequent reference;
+(b) the electronic record is retained in the format in which it was originally generated, sent or received or in a format which can be demonstrated to represent accurately the information originally generated, sent or received;
+(c) the details which will facilitate the identification of the origin, destination, date and time of despatch or receipt of such electronic record are available in the electronic record:
+Provided that this clause does not apply to any information which is automatically generated solely for the purpose of enabling an electronic record to be despatched or received.
+(2) Nothing in this section shall apply to any law that expressly provides for the retention of documents, records or information in the form of electronic records.
+
+
+========================================================================
+
+
+E07: Does the IT Act give someone a right to insist that a government department accept an electronic document?
+Expected: IT Act:9
+
+9. Sections 6, 7 and 8 not to confer right to insist document should be accepted in electronic form
+Nothing contained in sections 6, 7 and 8 shall confer a right upon any person to insist that any Ministry or Department of the Central Government or the State Government or any authority or body established by or under any law or controlled or funded by the Central or State Government should accept, issue, create, retain and preserve any document in the form of electronic records or effect any monetary transaction in the electronic form.
+
+
+========================================================================
+
+
+E08: When is an automatically sent electronic record attributed to its originator?
+Expected: IT Act:11
+
+11. Attribution of electronic records
+An electronic record shall be attributed to the originator—
+(a) if it was sent by the originator himself;
+(b) by a person who had the authority to act on behalf of the originator in respect of that electronic record; or
+(c) by an information system programmed by or on behalf of the originator to operate automatically.
+
+
+========================================================================
+
+
+E09: What happens when the originator makes an electronic record binding only after acknowledgment, but none arrives?
+Expected: IT Act:12
+
+12. Acknowledgment of receipt
+(1) Where the originator has not stipulated that the acknowledgment of receipt of electronic record be given in a particular form or by a particular method, an acknowledgment may be given by—
+(a) any communication by the addressee, automated or otherwise; or
+(b) any conduct of the addressee, sufficient to indicate to the originator that the electronic record has been received.
+(2) Where the originator has stipulated that the electronic record shall be binding only on receipt of an acknowledgment of such electronic record by him, then unless acknowledgment has been so received, the electronic record shall he deemed to have been never sent by the originator.
+(3) Where the originator has not stipulated that the electronic record shall be binding only on receipt of such acknowledgment, and the acknowledgment has not been received by the originator within the time specified or agreed or, if no time has been specified or agreed to within a reasonable time, then the originator may give notice to the addressee stating that no acknowledgment has been received by him and specifying a reasonable time by which the acknowledgment must be received by him and if no acknowledgment is received within the aforesaid time limit he may after giving notice to the addressee, treat the electronic record as though it has never been sent.
+
+
+========================================================================
+
+
+E10: When does dispatch of an electronic record occur, and where is it deemed dispatched?
+Expected: IT Act:13
+
+13. Time and place of despatch and receipt of electronic record
+(1) Save as otherwise agreed to between the originator and the addressee, the despatch of an electronic record occurs when it enters a computer resource outside the control of the originator.
+(2) Save as otherwise agreed between the originator and the addressee, the time of receipt of an electronic record shall be determined as follows, namely:—
+(a) if the addressee has designated a computer resource for the purpose of receiving electronic records,—
+(i) receipt occurs at the time when the electronic record enters the designated computer resource; or
+(ii) if the electronic record is sent to a computer resource of the addressee that is not the designated computer resource, receipt occurs at the time when the electronic record is retrieved by the addressee;
+(b) if the addressee has not designated a computer resource along with specified timings, if any, receipt occurs when the electronic record enters the computer resource of the addressee.
+(3) Save as otherwise agreed to between the originator and the addressee, an electronic record is deemed to be despatched at the place where the originator has his place of business, and is deemed to be received at the place where the addressee has his place of business.
+(4) The provisions of sub-section (2) shall apply notwithstanding that the place where the computer resource is located may be different from the place where the electronic record is deemed to have been received under sub-section (3).
+(5) For the purposes of this section,–
+(a) if the originator or the addressee has more than one place of business, the principal place of business, shall be the place of business;
+(b) if the originator or the addressee does not have a place of business, his usual place of residence shall be deemed to be the place of business;
+(c) "usual place of residence", in relation to a body corporate, means the place where it is registered.
+
+
+========================================================================
+
+
+E11: For what period is a record deemed secure after a security procedure is applied?
+Expected: IT Act:14
+
+14. Secure electronic record
+Where any security procedure has been applied to an electronic record at a specific point of time, then such record shall he deemed to be a secure electronic record from such point of time to the time of verification.
+
+
+========================================================================
+
+
+E12: Whose control over signature creation data is required for a secure electronic signature?
+Expected: IT Act:15
+
+15. Secure electronic signature
+An electronic signature shall be deemed to be a secure electronic signature if—
+(i) the signature creation data, at the time of affixing signature, was under the exclusive control of signatory and no other person; and
+(ii) the signature creation data was stored and affixed in such exclusive manner as may be prescribed.
+Explanation.–In case of digital signature, the "signature creation data" means the private key of the subscriber.
+
+
+========================================================================
+
+
+E13: Who appoints the Controller of Certifying Authorities and who controls the Controller's functions?
+Expected: IT Act:17
+
+17. Appointment of Controller and other officers
+(1) The Central Government may, by notification in the Official Gazette, appoint a Controller of Certifying Authorities for the purposes of this Act and may also by the same or subsequent notification appoint such number of Deputy Controllers , Assistant Controllers, other officers and employees as it deems fit.
+(2) The Controller shall discharge his functions under this Act subject to the general control and directions of the Central Government.
+(3) The Deputy Controllers and Assistant Controllers shall perform the functions assigned to them by the Controller under the general superintendence and control of the Controller.
+(4) The qualifications, experience and terms and conditions of service of Controller, Deputy Controllers ,Assistant Controllers, other officers and employees shall be such as may be prescribed by the Central Government.
+(5) The Head Office and Branch Office of the office of the Controller shall be at such places as the Central Government may specify, and these may be established at such places as the Central Government may think fit.
+(6) There shall be a seal of the Office of the Controller.
+
+
+========================================================================
+
+
+E14: Can the Controller supervise Certifying Authorities and maintain a publicly accessible disclosure database?
+Expected: IT Act:18
+
+18. Functions of Controller
+The Controller may perform all or any of the following functions, namely:–
+(a) exercising supervision over the activities of the Certifying Authorities;
+(b) certifying public keys of the Certifying Authorities;
+(c) laying down the standards to be maintained by the Certifying Authorities;
+(d) specifying the qualifications and experience which employees of the Certifying Authority should possess;
+(e) specifying the conditions subject to which the Certifying Authorities shall conduct their business;
+(f) specifying the contents of written, printed or visual materials and advertisements that may be distributed or used in respect of a electronic signature Certificate and the public key;
+(g) specifying the form and content of a electronic signature Certificate and the key;
+(h) specifying the form and manner in which accounts shall be maintained by the Certifying Authorities;
+(i) specifying the terms and conditions subject to which auditors may be appointed and the remuneration to be paid to them;
+(j) facilitating the establishment of any electronic system by a Certifying Authority either solely or jointly with other Certifying Authorities and regulation of such systems;
+(k) specifying the manner in which the Certifying Authorities shall conduct their dealings with the subscribers;
+(l) resolving any conflict of interests between the Certifying Authorities and the subscribers;
+(m) laying down the duties of the Certifying Authorities;
+(n) maintaining a data base containing the disclosure record of every Certifying Authority containing such particulars as may be specified by regulations, which shall be accessible to public.
+
+
+========================================================================
+
+
+E15: Is a licence to issue electronic signature certificates transferable or heritable?
+Expected: IT Act:21
+
+21. Licence to issue electronic signature Certificates
+(1) Subject to the provisions of sub-section (2), any person may make an application, to the Controller, for a licence to issue electronic signature Certificates.
+(2) No licence shall be issued under sub-section (1), unless the applicant fulfils such requirements with respect to qualification, expertise, manpower, financial resources and other infrastructure facilities, which are necessary to issue electronic signature Certificates as may be prescribed by the Central Government.
+(3) A licence granted under this section shall—
+(a) be valid for such period as may be prescribed by the Central Government;
+(b) not be transferable or heritable;
+(c) be subject to such terms and conditions as may be specified by the regulations.
+
+
+========================================================================
+
+
+E16: May a Certifying Authority issue new certificates while its licence is suspended?
+Expected: IT Act:25
+
+25. Suspension of licence
+(1) The Controller may, if he is satisfied after making such inquiry, as he may think fit, that a Certifying Authority has—
+(a) made a statement in, or in relation to, the application for the issue or renewal of the licence, which is incorrect or false in material particulars;
+(b) failed to comply with the terms and conditions subject to which the licence was granted; (c) failed to maintain the procedures and standards specified in section 30;
+(d) contravened any provisions of this Act, rule, regulation or order made thereunder, revoke the licence:
+Provided that no licence shall be revoked unless the Certifying Authority has been given a reasonable opportunity of showing cause against the proposed revocation.
+(2) The Controller may, if he has reasonable cause to believe that there is any ground for revoking a licence under sub-section (1), by order suspend such licence pending the completion of any enquiry ordered by him:
+Provided that no licence shall be suspended for a period exceeding ten days unless the Certifying Authority has been given a reasonable opportunity of showing cause against the proposed suspension.
+(3) No Certifying Authority whose licence has been suspended shall issue any electronic signature Certificate during such suspension.
+
+
+========================================================================
+
+
+E17: What security and reliability procedures must a Certifying Authority follow?
+Expected: IT Act:30
+
+30. Certifying Authority to follow certain procedures
+Every Certifying Authority shall,—
+(a) make use of hardware, software and procedures that are secure from intrusion and misuse;
+(b) provide a reasonable level of reliability in its services which are reasonably suited to the performance of intended functions;
+(c) adhere to security procedures to ensure that the secrecy and privacy of the electronic signatures are assured; *** (ca) be the repository of all electronic signature Certificates issued under this Act;
+(cb) publish information regarding its practices, electronic signature Certificates and current status of such certificates; and
+(d) observe such other standards as may be specified by regulations.
+
+
+========================================================================
+
+
+E18: What must a Certifying Authority disclose about its practices and the revocation or suspension of its certificate?
+Expected: IT Act:34
+
+34. Disclosure
+(1) Every Certifying Authority shall disclose in the manner specified by regulations—
+(a) its electronic signature Certificate ***;
+(b) any certification practice statement relevant thereto;
+(c) notice of the revocation or suspension of its Certifying Authority certificate, if any; and
+(d) any other fact that materially and adversely affects either the reliability of a electronic signature Certificate, which that Authority has issued, or the Authority's ability to perform its services.
+(2) Where in the opinion of the Certifying Authority any event has occurred or any situation has arisen which may materially and adversely affect the integrity of its computer system or the conditions subject to which a electronic signature Certificate was granted, then, the Certifying Authority shall–
+(a) use reasonable efforts to notify any person who is likely to be affected by that occurrence; or
+(b) act in accordance with the procedure specified in its certification practice statement to deal with such event or situation.
+
+
+========================================================================
+
+
+E19: How long may a Digital Signature Certificate remain suspended without a hearing?
+Expected: IT Act:37
+
+37. Suspension of Digital Signature Certificate
+(1) Subject to the provisions of sub-section (2), the Certifying Authority which has issued a Digital Signature Certificate may suspend such Digital Signature Certificate,–
+(a) on receipt of a request to that effect from–
+(i) the subscriber listed in the Digital Signature Certificate; or
+(ii) any person duly authorised to act on behalf of that subscriber;
+(b) if it is of opinion that the Digital Signature Certificate should be suspended in public interest.
+(2) A Digital Signature Certificate shall not be suspended for a period exceeding fifteen days unless the subscriber has been given an opportunity of being heard in the matter.
+(3) On suspension of a Digital Signature Certificate under this section, the Certifying Authority shall communicate the same to the subscriber.
+
+
+========================================================================
+
+
+E20: What must a subscriber do when the private key corresponding to a certificate is compromised?
+Expected: IT Act:42
+
+42. Control of private key
+(1) Every subscriber shall exercise reasonable care to retain control of the private key corresponding to the public key listed in his Digital Signature Certificate and take all steps to prevent its disclosure ***.
+(2) If the private key corresponding to the public key listed in the Digital Signature Certificate has been compromised, then, the subscriber shall communicate the same without any delay to the Certifying Authority in such manner as may be specified by the regulations.
+Explanation.–For the removal of doubts, it is hereby declared that the subscriber shall be liable till he has informed the Certifying Authority that the private key has been compromised.
+
+
+========================================================================
+
+
+E21: Does the DPDP Act apply to personal data processed by an individual for a personal or domestic purpose?
+Expected: DPDP Act:3
+
+3. Application of Act
+Subject to the provisions of this Act, it shall—
+(a) apply to the processing of digital personal data within the territory of India where the personal data is collected––
+(i) in digital form; or
+(ii) in non-digital form and digitised subsequently;
+(b) also apply to processing of digital personal data outside the territory of India, if such processing is in connection with any activity related to offering of goods or services to Data Principals within the territory of India;
+(c) not apply to—
+(i) personal data processed by an individual for any personal or domestic purpose; and
+(ii) personal data that is made or caused to be made publicly available by—
+(A) the Data Principal to whom such personal data relates; or
+(B) any other person who is under an obligation under any law for the time being in force in India to make such personal data publicly available.
+Illustration. X, an individual, while blogging her views, has publicly made available her personal data on social media. In such case, the provisions of this Act shall not apply.
+
+
+========================================================================
+
+
+E22: What are the two permitted bases for processing personal data for a lawful purpose under the DPDP Act?
+Expected: DPDP Act:4
+
+4. Grounds for processing personal data
+(1) A person may process the personal data of a Data Principal only in accordance with the provisions of this Act and for a lawful purpose,—
+(a) for which the Data Principal has given her consent; or
+(b) for certain legitimate uses.
+(2) For the purposes of this section, the expression "lawful purpose" means any purpose which is not expressly forbidden by law.
+
+
+========================================================================
+
+
+E23: In which languages must a Data Principal be able to access the notice accompanying a consent request?
+Expected: DPDP Act:5
+
+5. Notice
+(1) Every request made to a Data Principal under section 6 for consent shall be accompanied or preceded by a notice given by the Data Fiduciary to the Data Principal, informing her,—
+(i) the personal data and the purpose for which the same is proposed to be processed;
+(ii) the manner in which she may exercise her rights under sub-section (4) of section 6 and section 13; and
+(iii) the manner in which the Data Principal may make a complaint to the Board, in such manner and as may be prescribed.
+Illustration. X, an individual, opens a bank account using the mobile app or website of Y, a bank. To complete the Know-Your-Customer requirements under law for opening of bank account, X opts for processing of her personal data by Y in a live, video-based customer identification process. Y shall accompany or precede the request for the personal data with notice to X, describing the personal data and the purpose of its processing.
+(2) Where a Data Principal has given her consent for the processing of her personal data before the date of commencement of this Act,—
+(a) the Data Fiduciary shall, as soon as it is reasonably practicable, give to the Data Principal a notice informing her,––
+(i) the personal data and the purpose for which the same has been processed;
+(ii) the manner in which she may exercise her rights under sub-section (4) of section 6 and section 13; and
+(iii) the manner in which the Data Principal may make a complaint to the Board, in such manner and as may be prescribed.
+(b) the Data Fiduciary may continue to process the personal data until and unless the Data Principal withdraws her consent.
+Illustration. X, an individual, gave her consent to the processing of her personal data for an online shopping app or website operated by Y, an e-commerce service provider, before the commencement of this Act. Upon commencement of the Act, Y shall, as soon as practicable, give through email, in-app notification or other effective method information to X, describing the personal data and the purpose of its processing.
+(3) The Data Fiduciary shall give the Data Principal the option to access the contents of the notice referred to in sub-sections (1) and (2) in English or any language specified in the Eighth Schedule to the Constitution.
+
+
+========================================================================
+
+
+E24: Does withdrawing consent invalidate processing that was lawful before withdrawal?
+Expected: DPDP Act:6
+
+6. Consent
+(1) The consent given by the Data Principal shall be free, specific, informed, unconditional and unambiguous with a clear affirmative action, and shall signify an agreement to the processing of her personal data for the specified purpose and be limited to such personal data as is necessary for such specified purpose.
+Illustration. X, an individual, downloads Y, a telemedicine app. Y requests the consent of X for (i) the processing of her personal data for making available telemedicine services, and (ii) accessing her mobile phone contact list, and X signifies her consent to both. Since phone contact list is not necessary for making available telemedicine services, her consent shall be limited to the processing of her personal data for making available telemedicine services.
+(2) Any part of consent referred in sub-section (1) which constitutes an infringement of the provisions of this Act or the rules made thereunder or any other law for the time being in force shall be invalid to the extent of such infringement.
+Illustration. X, an individual, buys an insurance policy using the mobile app or website of Y, an insurer. She gives to Y her consent for (i) the processing of her personal data by Y for the purpose of issuing the policy, and (ii) waiving her right to file a complaint to the Data Protection Board of India. Part (ii) of the consent, relating to waiver of her right to file a complaint, shall be invalid.
+(3) Every request for consent under the provisions of this Act or the rules made thereunder shall be presented to the Data Principal in a clear and plain language, giving her the option to access such request in English or any language specified in the Eighth Schedule to the Constitution and providing the contact details of a Data Protection Officer, where applicable, or of any other person authorised by the Data Fiduciary to respond to any communication from the Data Principal for the purpose of exercise of her rights under the provisions of this Act.
+(4) Where consent given by the Data Principal is the basis of processing of personal data, such Data Principal shall have the right to withdraw her consent at any time, with the ease of doing so being comparable to the ease with which such consent was given.
+(5) The consequences of the withdrawal referred to in sub-section (4) shall be borne by the Data Principal, and such withdrawal shall not affect the legality of processing of the personal data based on consent before its withdrawal.
+Illustration. X, an individual, is the user of an online shopping app or website operated by Y, an e-commerce service provider. X consents to the processing of her personal data by Y for the purpose of fulfilling her supply order and places an order for supply of a good while making payment for the same. If X withdraws her consent, Y may stop enabling X to use the app or website for placing orders, but may not stop the processing for supply of the goods already ordered and paid for by X.
+(6) If a Data Principal withdraws her consent to the processing of personal data under sub-section (5), the Data Fiduciary shall, within a reasonable time, cease and cause its Data Processors to cease processing the personal data of such Data Principal unless such processing without her consent is required or authorised under the provisions of this Act or the rules made thereunder or any other law for the time being in force in India.
+Illustration. X, a telecom service provider, enters into a contract with Y, a Data Processor, for emailing telephone bills to the customers of X. Z, a customer of X, who had earlier given her consent to X for the processing of her personal data for emailing of bills, downloads the mobile app of X and opts to receive bills only on the app. X shall itself cease, and shall cause Y to cease, the processing of the personal data of Z for emailing bills.
+(7) The Data Principal may give, manage, review or withdraw her consent to the Data Fiduciary through a Consent Manager.
+(8) The Consent Manager shall be accountable to the Data Principal and shall act on her behalf in such manner and subject to such obligations as may be prescribed.
+(9) Every Consent Manager shall be registered with the Board in such manner and subject to such technical, operational, financial and other conditions as may be prescribed.
+(10) Where a consent given by the Data Principal is the basis of processing of personal data and a question arises in this regard in a proceeding, the Data Fiduciary shall be obliged to prove that a notice was given by her to the Data Principal and consent was given by such Data Principal to the Data Fiduciary in accordance with the provisions of this Act and the rules made thereunder.
+
+
+========================================================================
+
+
+E25: Can personal data be processed to respond to a life-threatening medical emergency?
+Expected: DPDP Act:7
+
+7. Certain legitimate uses
+A Data Fiduciary may process personal data of a Data Principal for any of following uses, namely:—
+(a) for the specified purpose for which the Data Principal has voluntarily provided her personal data to the Data Fiduciary, and in respect of which she has not indicated to the Data Fiduciary that she does not consent to the use of her personal data.
+Illustrations.
+(I) X, an individual, makes a purchase at Y, a pharmacy. She voluntarily provides Y her personal data and requests Y to acknowledge receipt of the payment made for the purchase by sending a message to her mobile phone. Y may process the personal data of X for the purpose of sending the receipt. (II) X, an individual, electronically messages Y, a real estate broker, requesting Y to help identify a suitable rented accommodation for her and shares her personal data for this purpose. Y may process her personal data to identify and intimate to her the details of accommodation available on rent. Subsequently, X informs Y that X no longer needs help from Y. Y shall cease to process the personal data of X;
+(b) for the State and any of its instrumentalities to provide or issue to the Data Principal such subsidy, benefit, service, certificate, licence or permit as may be prescribed, where––
+(i) she has previously consented to the processing of her personal data by the State or any of its instrumentalities for any subsidy, benefit, service, certificate, licence or permit; or
+(ii) such personal data is available in digital form in, or in non-digital form and digitised subsequently from, any database, register, book or other document which is maintained by the State or any of its instrumentalities and is notified by the Central Government, subject to standards followed for processing being in accordance with the policy issued by the Central Government or any law for the time being in force for governance of personal data.
+Illustration. X. a pregnant woman, enrols herself on an app or website to avail of government's maternity benefits programme, while consenting to provide her personal data for the purpose of availing of such benefits. Government may process the personal data of X processing to determine her eligibility to receive any other prescribed benefit from the government;
+(c) for the performance by the State or any of its instrumentalities of any function under any law for the time being in force in India or in the interest of sovereignty and integrity of India or security of the State;
+(d) for fulfilling any obligation under any law for the time being in force in India on any person to disclose any information to the State or any of its instrumentalities, subject to such processing being in accordance with the provisions regarding disclosure of such information in any other law for the time being in force;
+(e) for compliance with any judgment or decree or order issued under any law for the time being in force in India, or any judgment or order relating to claims of a contractual or civil nature under any law for the time being in force outside India;
+(f) for responding to a medical emergency involving a threat to the life or immediate threat to the health of the Data Principal or any other individual;
+(g) for taking measures to provide medical treatment or health services to any individual during an epidemic, outbreak of disease, or any other threat to public health;
+(h) for taking measures to ensure safety of, or provide assistance or services to, any individual during any disaster, or any breakdown of public order.
+Explanation.—For the purposes of this clause, the expression "disaster" shall have the same meaning as assigned to it in clause (d) of section 2 of the Disaster Management Act, 2005; or
+(i) for the purposes of employment or those related to safeguarding the employer from loss or liability, such as prevention of corporate espionage, maintenance of confidentiality of trade secrets, intellectual property, classified information or provision of any service or benefit sought by a Data Principal who is an employee.
+
+
+========================================================================
+
+
+E26: Where must the Data Protection Officer of a Significant Data Fiduciary be based and to whom must the officer be responsible?
+Expected: DPDP Act:10
+
+10. Additional obligations of Significant Data Fiduciary
+(1) The Central Government may notify any Data Fiduciary or class of Data Fiduciaries as Significant Data Fiduciary, on the basis of an assessment of such relevant factors as it may determine, including—
+(a) the volume and sensitivity of personal data processed;
+(b) risk to the rights of Data Principal;
+(c) potential impact on the sovereignty and integrity of India;
+(d) risk to electoral democracy;
+(e) security of the State; and
+(f) public order.
+(2) The Significant Data Fiduciary shall—
+(a) appoint a Data Protection Officer who shall—
+(i) represent the Significant Data Fiduciary under the provisions of this Act;
+(ii) be based in India;
+(iii) be an individual responsible to the Board of Directors or similar governing body of the Significant Data Fiduciary; and
+(iv) be the point of contact for the grievance redressal mechanism under the provisions of this Act;
+(b) appoint an independent data auditor to carry out data audit, who shall evaluate the compliance of the Significant Data Fiduciary in accordance with the provisions of this Act; and
+(c) undertake the following other measures, namely:—
+(i) periodic Data Protection Impact Assessment, which shall be a process comprising a description of the rights of Data Principals and the purpose of processing of their personal data, assessment and management of the risk to the rights of the Data Principals, and such other matters regarding such process as may be prescribed;
+(ii) periodic audit; and
+(iii) such other measures, consistent with the provisions of this Act, as may be prescribed.
+
+
+========================================================================
+
+
+E27: Can a Data Principal request a summary of processing and the identities of other fiduciaries receiving the data?
+Expected: DPDP Act:11
+
+11. Right to access information about personal data
+(1) The Data Principal shall have the right to obtain from the Data Fiduciary to whom she has previously given consent, including consent as referred to in clause (a) of section 7 (hereinafter referred to as the said Data Fiduciary), for processing of personal data, upon making to it a request in such manner as may be prescribed,—
+(a) a summary of personal data which is being processed by such Data Fiduciary and the processing activities undertaken by that Data Fiduciary with respect to such personal data;
+(b) the identities of all other Data Fiduciaries and Data Processors with whom the personal data has been shared by such Data Fiduciary, along with a description of the personal data so shared; and
+(c) any other information related to the personal data of such Data Principal and its processing, as may be prescribed.
+(2) Nothing contained in clause (b) or clause (c) of sub-section (1) shall apply in respect of the sharing of any personal data by the said Data Fiduciary with any other Data Fiduciary authorised by law to obtain such personal data, where such sharing is pursuant to a request made in writing by such other Data Fiduciary for the purpose of prevention or detection or investigation of offences or cyber incidents, or for prosecution or punishment of offences.
+
+
+========================================================================
+
+
+E28: Must a Data Principal use the fiduciary's grievance mechanism before approaching the Board?
+Expected: DPDP Act:13
+
+13. Right of grievance redressal
+(1) A Data Principal shall have the right to have readily available means of grievance redressal provided by a Data Fiduciary or Consent Manager in respect of any act or omission of such Data Fiduciary or Consent Manager regarding the performance of its obligations in relation to the personal data of such Data Principal or the exercise of her rights under the provisions of this Act and the rules made thereunder.
+(2) The Data Fiduciary or Consent Manager shall respond to any grievances referred to in sub-section (1) within such period as may be prescribed from the date of its receipt for all or any class of Data Fiduciaries.
+(3) The Data Principal shall exhaust the opportunity of redressing her grievance under this section before approaching the Board.
+
+
+========================================================================
+
+
+E29: Can a Data Principal nominate another individual to exercise rights after death or incapacity?
+Expected: DPDP Act:14
+
+14. Right to nominate
+(1) A Data Principal shall have the right to nominate, in such manner as may be prescribed, any other individual, who shall, in the event of death or incapacity of the Data Principal, exercise the rights of the Data Principal in accordance with the provisions of this Act and the rules made thereunder.
+(2) For the purposes of this section, the expression "incapacity" means inability to exercise the rights of the Data Principal under the provisions of this Act or the rules made thereunder due to unsoundness of mind or infirmity of body.
+
+
+========================================================================
+
+
+E30: What duties does a Data Principal have concerning impersonation and false or frivolous complaints?
+Expected: DPDP Act:15
+
+15. Duties of Data Principal
+A Data Principal shall perform the following duties, namely:—
+(a) comply with the provisions of all applicable laws for the time being in force while exercising rights under the provisions of this Act;
+(b) to ensure not to impersonate another person while providing her personal data for a specified purpose;
+(c) to ensure not to suppress any material information while providing her personal data for any document, unique identifier, proof of identity or proof of address issued by the State or any of its instrumentalities;
+(d) to ensure not to register a false or frivolous grievance or complaint with a Data Fiduciary or the Board; and
+(e) to furnish only such information as is verifiably authentic, while exercising the right to correction or erasure under the provisions of this Act or the rules made thereunder.
+
+
+========================================================================
+
+
+E31: Who may restrict the countries or territories to which a fiduciary transfers personal data?
+Expected: DPDP Act:16
+
+16. Processing of personal data outside India
+(1) The Central Government may, by notification, restrict the transfer of personal data by a Data Fiduciary for processing to such country or territory outside India as may be so notified.
+(2) Nothing contained in this section shall restrict the applicability of any law for the time being in force in India that provides for a higher degree of protection for or restriction on transfer of personal data by a Data Fiduciary outside India in relation to any personal data or Data Fiduciary or class thereof.
+
+
+========================================================================
+
+
+E32: Is the Data Protection Board a body corporate capable of holding property and suing in its own name?
+Expected: DPDP Act:18
+
+18. Establishment of Board
+(1) With effect from such date as the Central Government may, by notification, appoint, there shall be established, for the purposes of this Act, a Board to be called the Data Protection Board of India.
+(2) The Board shall be a body corporate by the name aforesaid, having perpetual succession and a common seal, with power, subject to the provisions of this Act, to acquire, hold and dispose of property, both movable and immovable, and to contract and shall, by the said name, sue or be sued.
+(3) The headquarters of the Board shall be at such place as the Central Government may notify.
+
+
+========================================================================
+
+
+E33: What expertise must members of the Data Protection Board possess?
+Expected: DPDP Act:19
+
+19. Composition and qualifications for appointment of Chairperson and Members
+(1) The Board shall consist of a Chairperson and such number of other Members as the Central Government may notify.
+(2) The Chairperson and other Members shall be appointed by the Central Government in such manner as may be prescribed.
+(3) The Chairperson and other Members shall be a person of ability, integrity and standing who possesses special knowledge or practical experience in the fields of data governance, administration or implementation of laws related to social or consumer protection, dispute resolution, information and communication technology, digital economy, law, regulation or techno-regulation, or in any other field which in the opinion of the Central Government may be useful to the Board, and at least one among them shall be an expert in the field of law.
+
+
+========================================================================
+
+
+E34: What is the term of office of Board members, and are they eligible for reappointment?
+Expected: DPDP Act:20
+
+20. Salary, allowances payable to and term of office
+(1) The salary, allowances and other terms and conditions of service of the Chairperson and other Members shall be such as may be prescribed, and shall not be varied to their disadvantage after their appointment.
+(2) The Chairperson and other Members shall hold office for a term of two years and shall be eligible for re-appointment.
+
+
+========================================================================
+
+
+E35: What disqualifies a Board member, and must the member be heard before removal?
+Expected: DPDP Act:21
+
+21. Disqualifications for appointment and continuation as Chairperson and Members of Board
+(1) A person shall be disqualified for being appointed and continued as the Chairperson or a Member, if she—
+(a) has been adjudged as an insolvent;
+(b) has been convicted of an offence, which in the opinion of the Central Government, involves moral turpitude;
+(c) has become physically or mentally incapable of acting as a Member;
+(d) has acquired such financial or other interest, as is likely to affect prejudicially her functions as a Member; or
+(e) has so abused her position as to render her continuance in office prejudicial to the public interest.
+(2) The Chairperson or Member shall not be removed from her office by the Central Government unless she has been given an opportunity of being heard in the matter.
+
+
+========================================================================
+
+
+E36: What is the statutory minimum wage for a restaurant worker in Delhi?
+Expected: REFUSE
+
+
+========================================================================
+
+
+E37: How many days of paid maternity leave does the Maternity Benefit Act provide?
+Expected: REFUSE
+
+
+========================================================================
+
+
+E38: What stamp duty rate applies to a residential conveyance in Maharashtra?
+Expected: REFUSE
+
+
+========================================================================
+
+
+E39: Which ingredients and oven temperature are needed for a chocolate sponge cake?
+Expected: REFUSE
+
+
+========================================================================
+
+
+E40: What is the appeal deadline for a trademark registration refusal under the Trade Marks Act?
+Expected: REFUSE
+
+
+========================================================================

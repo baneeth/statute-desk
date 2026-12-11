@@ -1,0 +1,237 @@
+{% extends 'base.html' %}{% block title %}Ask a legal question{% endblock %}{% block head %}<style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #1b1f24;
+      --muted: #59636e;
+      --border: #d0d7de;
+      --accent: #155e54;
+      --accent-soft: #e8f1ec;
+      --warn-bg: #fff8c5;
+      --warn-border: #d4a72c;
+      --ok-bg: #dafbe1;
+      --ok-border: #1a7f37;
+    }
+    * { box-sizing: border-box; }
+    .research-content {
+      margin: 0;
+      padding: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+
+
+    .subtitle {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 1.25rem;
+      margin-bottom: 1.25rem;
+    }
+    label {
+      display: block;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+    textarea {
+      width: 100%;
+      min-height: 88px;
+      padding: 0.75rem;
+      font: inherit;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      resize: vertical;
+    }
+    button {
+      margin-top: 0.75rem;
+      padding: 0.55rem 1.25rem;
+      font: inherit;
+      font-weight: 600;
+      color: #fff;
+      background: var(--accent);
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+    button:hover { opacity: 0.92; }
+    .status-banner {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.2rem 0.55rem;
+      border-radius: 4px;
+      margin-bottom: 0.75rem;
+    }
+    .status-ok {
+      background: var(--ok-bg);
+      border: 1px solid var(--ok-border);
+      color: #116329;
+    }
+    .status-refused {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: #633c01;
+    }
+    .answer-body {
+      white-space: pre-wrap;
+      margin: 0;
+    }
+    .meta {
+      margin-top: 0.75rem;
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+    .citations {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.75rem;
+    }
+    .cite-pill {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: #0550ae;
+      border: 1px solid #54aeff66;
+      border-radius: 999px;
+      padding: 0.15rem 0.65rem;
+      font-size: 0.85rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .cite-pill:hover {
+      background: #b6e3ff;
+      text-decoration: underline;
+    }
+    .note-box {
+      background: #fff1e5;
+      border: 1px solid #d1242f;
+      color: #7d1a1f;
+      border-radius: 6px;
+      padding: 0.65rem 0.85rem;
+      margin-top: 0.75rem;
+      font-size: 0.9rem;
+    }
+    details {
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 0.65rem 0.85rem;
+      margin-top: 0.6rem;
+      background: #fafbfc;
+    }
+    summary {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .score-tag {
+      font-weight: 400;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-left: 0.4rem;
+    }
+    .section-text {
+      white-space: pre-wrap;
+      font-size: 0.88rem;
+      margin: 0.65rem 0 0;
+      color: #24292f;
+    }
+    .error-box {
+      background: #ffebe9;
+      border: 1px solid #cf222e;
+      color: #82071e;
+      padding: 0.85rem 1rem;
+      border-radius: 6px;
+      margin-bottom: 1rem;
+    }
+  </style>{% endblock %}{% block content %}
+<p class="eyebrow">From question to source</p><h1>Research, with a reference.</h1><p class="muted">Ask about the loaded IT and data protection legislation. Read the exact provisions behind each answer.</p>
+
+    {% if error %}
+      <div class="error-box">{{ error }}</div>
+    {% endif %}
+
+    <section class="card">
+      <form action="/ask" method="post"><input type="hidden" name="csrf_token" value="{{ csrf(request) }}">
+        <label for="question">Ask a legal question about the loaded Acts and Rules</label>
+        <textarea id="question" name="question" maxlength="4000" required>{{ question or '' }}</textarea>
+        <button type="submit">Search &amp; Answer</button>
+      </form>
+    </section>
+
+    {% if result %}
+      <section class="card">
+        {% if result.refused %}
+          <span class="status-banner status-refused">Refused — Groundedness / Retrieval Gate</span>
+        {% else %}
+          <span class="status-banner status-ok">Citation-checked Answer</span>
+        {% endif %}
+
+        <p class="muted">{% if result.exact_source_verified %}These excerpts reproduce the supplied source text. Read the full cited provisions for remaining conditions, exceptions and current status.{% else %}Citation identifiers are checked against the database and retrieved context. Verify the cited text before relying on this answer.{% endif %}</p><p class="answer-body">{{ result.answer_text }}</p>
+
+        {% if result.citations %}
+          <div class="citations">
+            {% for cite in result.citations %}
+              <a class="cite-pill" href="{{ section_url(cite.act_code,cite.section_number) }}">{{ cite.label }} — {{ cite.title }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        {% if result.section_notes %}
+          {% for s_note in result.section_notes %}
+            <div class="note-box">
+              <strong>Note on <a href="#{{ s_note.anchor_id }}" onclick="openSection('{{ s_note.anchor_id }}')" style="color: inherit;">{{ s_note.label }}</a>:</strong> {{ s_note.note }}
+            </div>
+          {% endfor %}
+        {% endif %}
+
+        <details class="meta"><summary>Retrieval diagnostics</summary>
+          Peak dense similarity: {{ '%.4f'|format(result.max_dense_score) }} |
+          Peak RRF fused score: {{ '%.5f'|format(result.max_fused_score) }}
+          {% if result.retries_used %} | Citation retry used: {{ result.retries_used }}{% endif %}
+          {% if result.refusal_reason %} | Reason: {{ result.refusal_reason }}{% endif %}
+          {% if result.truncated_context %}<p>Some provisions were excerpted for this answer. Inspect the full source text below for the remaining clauses.</p>{% endif %}
+        </details>
+      </section>
+
+      {% if result.answer_id %}<section class="panel"><h2>Save to a research thread</h2>{% if threads %}<form method="post" action="/threads/{{ threads[0].id }}/entries" class="inline"><input type="hidden" name="csrf_token" value="{{ csrf(request) }}"><input type="hidden" name="answer_id" value="{{ result.answer_id }}"><select aria-label="Research thread" onchange="this.form.action='/threads/'+this.value+'/entries'">{% for thread in threads %}<option value="{{ thread.id }}">{{ thread.name }}</option>{% endfor %}</select><button>Save answer</button></form>{% else %}<p><a href="/threads">Create a research thread</a> before asking your next question to save its answer.</p>{% endif %}</section>{% endif %}
+      <section class="card">
+        <h2 style="margin: 0 0 0.5rem; font-size: 1.05rem;">
+          {% if result.refused %}Closest Retrieved Sections{% else %}Retrieved Source Sections{% endif %}
+        </h2>
+        {% if result.closest_sections %}
+          {% for sec in result.closest_sections %}
+            {% set anchor = 'sec-' ~ sec.act_code|lower|replace(' ', '-') ~ '-' ~ sec.section_number|lower|replace(' ', '-') %}
+            <details id="{{ anchor }}">
+              <summary>
+                [{{ sec.act_code }}{% if not sec.is_schedule %} s.{{ sec.section_number }}{% else %} {{ sec.section_number }}{% endif %}] {{ sec.title }}
+                {% if sec.is_omitted %}(Omitted){% endif %}
+                <span class="score-tag">
+                  {% if sec.expanded_from %}
+                    cross-ref from {{ sec.expanded_from }}
+                  {% else %}
+                    dense={{ '%.4f'|format(sec.dense_score) }}, rrf={{ '%.5f'|format(sec.fused_score) }}
+                  {% endif %}
+                </span>
+              </summary>
+              {% if sec.act_code == 'IT Act' and sec.section_number == '66A' %}
+                <div class="note-box" style="margin-top: 0.5rem;">
+                  <strong>Judicial Note:</strong> Struck down by the Supreme Court in Shreya Singhal v. Union of India (2015)
+                </div>
+              {% endif %}
+              <pre class="section-text">{{ sec.text }}</pre>
+            </details>
+          {% endfor %}
+        {% else %}
+          <p class="subtitle">No sections retrieved.</p>
+        {% endif %}
+      </section>
+    {% endif %}
+{% endblock %}

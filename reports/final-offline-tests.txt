@@ -1,0 +1,85 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.0.2, pluggy-1.7.0 -- C:\Users\banee\AppData\Local\Temp\statute-desk-final-offline-26wg0pa8\statute-desk-1.0.0\.venv\Scripts\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\banee\AppData\Local\Temp\statute-desk-final-offline-26wg0pa8\statute-desk-1.0.0
+configfile: pyproject.toml
+testpaths: tests
+plugins: anyio-4.16.0
+collecting ... collected 56 items
+
+tests/test_grounded_excerpts.py::test_exact_penalty_row_is_accepted PASSED [  1%]
+tests/test_grounded_excerpts.py::test_valid_citation_cannot_hide_changed_amount PASSED [  3%]
+tests/test_grounded_excerpts.py::test_penalty_quote_must_preserve_whole_breach_row PASSED [  5%]
+tests/test_grounded_excerpts.py::test_source_quote_must_be_in_actual_prompt PASSED [  7%]
+tests/test_grounded_excerpts.py::test_unverified_paraphrase_is_retried_for_exact_evidence PASSED [  8%]
+tests/test_grounded_excerpts.py::test_output_limit_is_a_service_error_not_a_partial_legal_answer PASSED [ 10%]
+tests/test_grounded_excerpts.py::test_unknown_passage_selection_cannot_invent_a_source PASSED [ 12%]
+tests/test_grounded_excerpts.py::test_selected_passage_is_rendered_from_source_without_model_copying PASSED [ 14%]
+tests/test_grounded_excerpts.py::test_context_budget_does_not_cut_a_condition_away_from_its_remedy PASSED [ 16%]
+tests/test_grounded_excerpts.py::test_subsection_list_retains_its_operative_consequence PASSED [ 17%]
+tests/test_grounded_excerpts.py::test_unnumbered_provision_retains_all_lettered_conditions PASSED [ 19%]
+tests/test_grounded_excerpts.py::test_requested_unloaded_act_cannot_be_replaced_by_a_different_act PASSED [ 21%]
+tests/test_grounded_excerpts.py::test_requested_loaded_act_remains_supported PASSED [ 23%]
+tests/test_imports_and_rules.py::test_bundled_rule_numbers_schedules_and_wrapped_headings PASSED [ 25%]
+tests/test_imports_and_rules.py::test_import_preview_rejects_unofficial_urls_and_invalid_files PASSED [ 26%]
+tests/test_imports_and_rules.py::test_html_preview_confirm_preserves_other_documents PASSED [ 28%]
+tests/test_imports_and_rules.py::test_index_failure_rolls_back_chunks_and_fts PASSED [ 30%]
+tests/test_parser.py::test_known_sections_exist PASSED                   [ 32%]
+tests/test_parser.py::test_it_act_43a_and_66f_parse_correctly PASSED     [ 33%]
+tests/test_parser.py::test_it_act_omitted_stubs_flagged PASSED           [ 35%]
+tests/test_parser.py::test_it_act_no_chapter_leak_or_truncated_titles PASSED [ 37%]
+tests/test_parser.py::test_dpdp_s8_title_and_subclauses PASSED           [ 39%]
+tests/test_parser.py::test_no_stray_brackets_in_text_or_chapter_labels PASSED [ 41%]
+tests/test_qa_and_app.py::test_hybrid_retrieval_deduplicates_sections PASSED [ 42%]
+tests/test_qa_and_app.py::test_per_act_diversification_caps_each_act PASSED [ 44%]
+tests/test_qa_and_app.py::test_citation_checker_rejects_fake_section PASSED [ 46%]
+tests/test_qa_and_app.py::test_citation_checker_rejects_unretrieved_db_section PASSED [ 48%]
+tests/test_qa_and_app.py::test_citation_checker_retries_once_and_succeeds PASSED [ 50%]
+tests/test_qa_and_app.py::test_citation_checker_refuses_after_failed_retry PASSED [ 51%]
+tests/test_qa_and_app.py::test_off_topic_question_refuses_without_calling_llm PASSED [ 53%]
+tests/test_qa_and_app.py::test_fastapi_page_and_mocked_qa_flow PASSED    [ 55%]
+tests/test_qa_and_app.py::test_llm_not_supported_refusal_path_and_closest_sections PASSED [ 57%]
+tests/test_qa_and_app.py::test_llm_not_supported_on_retry_refuses_with_closest_sections PASSED [ 58%]
+tests/test_qa_and_app.py::test_fastapi_not_supported_renders_refusal_and_closest_sections PASSED [ 60%]
+tests/test_qa_and_app.py::test_section_66a_shreya_singhal_note_shown_when_retrieved_or_cited PASSED [ 62%]
+tests/test_qa_and_app.py::test_tolerant_refusal_and_prompt_rule_placement PASSED [ 64%]
+tests/test_qa_and_app.py::test_prompt_token_guard_truncates_long_sections PASSED [ 66%]
+tests/test_qa_and_app.py::test_cross_reference_expansion_adds_schedule_and_referenced_section PASSED [ 67%]
+tests/test_qa_and_app.py::test_context_excerpt_keeps_matching_later_subsection PASSED [ 69%]
+tests/test_qa_and_app.py::test_rule_citation_cannot_be_mislabeled_as_act_section PASSED [ 71%]
+tests/test_qa_and_app.py::test_bare_citation_is_retried_then_refused PASSED [ 73%]
+tests/test_qa_and_app.py::test_reranking_preserves_floor_and_document_caps PASSED [ 75%]
+tests/test_workspace.py::test_library_tree_search_full_text_and_missing PASSED [ 76%]
+tests/test_workspace.py::test_reject_invalid_thread_names_with_visible_errors[] PASSED [ 78%]
+tests/test_workspace.py::test_reject_invalid_thread_names_with_visible_errors[   ] PASSED [ 80%]
+tests/test_workspace.py::test_reject_invalid_thread_names_with_visible_errors[xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx] PASSED [ 82%]
+tests/test_workspace.py::test_empty_states_and_escaped_names PASSED      [ 83%]
+tests/test_workspace.py::test_save_answer_and_print_note_exact_snapshots PASSED [ 85%]
+tests/test_workspace.py::test_pins_idempotent_unpin_and_snapshot PASSED  [ 87%]
+tests/test_workspace.py::test_other_users_cannot_read_threads_save_answers_or_pin PASSED [ 89%]
+tests/test_workspace.py::test_printed_note_keeps_66a_status_annotation PASSED [ 91%]
+tests/test_workspace.py::test_answer_ownership_and_input_limits PASSED   [ 92%]
+tests/test_workspace.py::test_login_logout_csrf_and_session_isolation PASSED [ 94%]
+tests/test_workspace.py::test_evaluation_dataset_matches_corpus_and_excludes_calibration PASSED [ 96%]
+tests/test_workspace.py::test_usage_records_success_and_model_failure PASSED [ 98%]
+tests/test_workspace.py::test_bundled_evaluation_requires_complete_evidence PASSED [100%]
+
+============================== warnings summary ===============================
+.venv\Lib\site-packages\starlette\testclient.py:40
+  C:\Users\banee\AppData\Local\Temp\statute-desk-final-offline-26wg0pa8\statute-desk-1.0.0\.venv\Lib\site-packages\starlette\testclient.py:40: DeprecationWarning: The anyio.abc.BlockingPortal alias is deprecated, use anyio.from_thread.BlockingPortal instead.
+    _PortalFactoryType = typing.Callable[[], typing.ContextManager[anyio.abc.BlockingPortal]]
+
+<frozen importlib._bootstrap>:241
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyPacked has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type SwigPyObject has no __module__ attribute
+
+<frozen importlib._bootstrap>:241
+  <frozen importlib._bootstrap>:241: DeprecationWarning: builtin type swigvarlink has no __module__ attribute
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+======================= 56 passed, 6 warnings in 34.20s =======================
+sys:1: DeprecationWarning: builtin type swigvarlink has no __module__ attribute

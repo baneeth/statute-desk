@@ -1,0 +1,388 @@
+[
+  {
+    "id": "IN_01",
+    "question": "If a company leaks my sensitive medical or bank records because of bad security, can I get money from them?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2001,
+        "act": "IT Act",
+        "section": "38"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2049,
+        "act": "IT Act",
+        "section": "69B"
+      },
+      {
+        "id": 1961,
+        "act": "IT Act",
+        "section": "2"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1921,
+        "act": "DPDP Act",
+        "section": "7"
+      },
+      {
+        "id": 1920,
+        "act": "DPDP Act",
+        "section": "6"
+      },
+      {
+        "id": 2086,
+        "act": "IT Act",
+        "section": "Schedule 2"
+      },
+      {
+        "id": 2007,
+        "act": "IT Act",
+        "section": "43"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "error",
+    "prompt_tokens": 3909,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "error": "Connection error.",
+    "elapsed_seconds": 5.73,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_05",
+    "question": "Can I ask a company to delete or fix wrong personal info they hold about me?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1926,
+        "act": "DPDP Act",
+        "section": "12"
+      },
+      {
+        "id": 1916,
+        "act": "DPDP Act",
+        "section": "2"
+      },
+      {
+        "id": 1918,
+        "act": "DPDP Act",
+        "section": "4"
+      },
+      {
+        "id": 2021,
+        "act": "IT Act",
+        "section": "52D"
+      },
+      {
+        "id": 2007,
+        "act": "IT Act",
+        "section": "43"
+      },
+      {
+        "id": 2075,
+        "act": "IT Act",
+        "section": "85"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 1921,
+        "act": "DPDP Act",
+        "section": "7"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "error",
+    "prompt_tokens": 3562,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "error": "Connection error.",
+    "elapsed_seconds": 4.75,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_08",
+    "question": "How big can the fine get if a company fails to stop a data leak under the new privacy law?",
+    "retrieved": [
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 2040,
+        "act": "IT Act",
+        "section": "66E"
+      },
+      {
+        "id": 2048,
+        "act": "IT Act",
+        "section": "69A"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 1920,
+        "act": "DPDP Act",
+        "section": "6"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 1930,
+        "act": "DPDP Act",
+        "section": "16"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "error",
+    "prompt_tokens": 5549,
+    "truncated": false,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "error": "Connection error.",
+    "elapsed_seconds": 4.73,
+    "expected_status": "answered"
+  },
+  {
+    "id": "OFF_01",
+    "question": "What are the grounds for anticipatory bail under Section 438 of the Code of Criminal Procedure?",
+    "retrieved": [
+      {
+        "id": 1942,
+        "act": "DPDP Act",
+        "section": "28"
+      },
+      {
+        "id": 2062,
+        "act": "IT Act",
+        "section": "77B"
+      },
+      {
+        "id": 2066,
+        "act": "IT Act",
+        "section": "80"
+      },
+      {
+        "id": 2027,
+        "act": "IT Act",
+        "section": "58"
+      },
+      {
+        "id": 2011,
+        "act": "IT Act",
+        "section": "46"
+      },
+      {
+        "id": 1954,
+        "act": "DPDP Act",
+        "section": "40"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 1941,
+        "act": "DPDP Act",
+        "section": "27"
+      },
+      {
+        "id": 1982,
+        "act": "IT Act",
+        "section": "19"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "error",
+    "prompt_tokens": 5566,
+    "truncated": false,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "error": "Connection error.",
+    "elapsed_seconds": 4.73,
+    "expected_status": "refused"
+  },
+  {
+    "id": "OFF_05",
+    "question": "What is the limitation period for filing a suit for breach of contract under the Limitation Act?",
+    "retrieved": [
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2029,
+        "act": "IT Act",
+        "section": "60"
+      },
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2031,
+        "act": "IT Act",
+        "section": "62"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 1973,
+        "act": "IT Act",
+        "section": "10A"
+      },
+      {
+        "id": 1946,
+        "act": "DPDP Act",
+        "section": "32"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 1942,
+        "act": "DPDP Act",
+        "section": "28"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "error",
+    "prompt_tokens": 4531,
+    "truncated": false,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "error": "Connection error.",
+    "elapsed_seconds": 4.67,
+    "expected_status": "refused"
+  },
+  {
+    "id": "UNREL_01",
+    "question": "How do you bake a sourdough bread starter at home?",
+    "retrieved": [
+      {
+        "id": 2003,
+        "act": "IT Act",
+        "section": "40"
+      },
+      {
+        "id": 1976,
+        "act": "IT Act",
+        "section": "13"
+      },
+      {
+        "id": 2057,
+        "act": "IT Act",
+        "section": "74"
+      },
+      {
+        "id": 1962,
+        "act": "IT Act",
+        "section": "3"
+      },
+      {
+        "id": 1946,
+        "act": "DPDP Act",
+        "section": "32"
+      },
+      {
+        "id": 1936,
+        "act": "DPDP Act",
+        "section": "22"
+      },
+      {
+        "id": 1942,
+        "act": "DPDP Act",
+        "section": "28"
+      },
+      {
+        "id": 1956,
+        "act": "DPDP Act",
+        "section": "42"
+      }
+    ],
+    "raw_answers": [],
+    "citation_checks": [],
+    "status": "refused",
+    "prompt_tokens": 2754,
+    "truncated": false,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": true,
+    "reason": "Weak retrieval; application does not call the model",
+    "elapsed_seconds": 0.12,
+    "expected_status": "refused"
+  }
+]

@@ -1,0 +1,174 @@
+[
+  {
+    "id": "IN_01",
+    "model": "qwen2.5-legal",
+    "question": "If a company leaks my sensitive medical or bank records because of bad security, can I get money from them?",
+    "retrieved": [
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2007,
+        "act": "IT Act",
+        "section": "43"
+      },
+      {
+        "id": 2033,
+        "act": "IT Act",
+        "section": "64"
+      },
+      {
+        "id": 2121,
+        "act": "IT Rules",
+        "section": "3"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 1921,
+        "act": "DPDP Act",
+        "section": "7"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2123,
+        "act": "IT Rules",
+        "section": "4"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\"]"
+    ],
+    "rendered_answers": [
+      "\"Where a body corporate, possessing, dealing or handling any sensitive personal data or information in a computer resource which it owns, controls or operates, is negligent in implementing and maintaining reasonable security practices and procedures and thereby causes wrongful loss or wrongful gain\" [IT Act s.43A]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "IT Act",
+            "section_number": "43A",
+            "title": "Compensation for failure to protect data",
+            "anchor_id": "sec-it-act-43a",
+            "label": "[IT Act s.43A]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 1567,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 56.5,
+    "expected_status": "answered"
+  },
+  {
+    "id": "IN_05",
+    "model": "qwen2.5-legal",
+    "question": "Can I ask a company to delete or fix wrong personal info they hold about me?",
+    "retrieved": [
+      {
+        "id": 1926,
+        "act": "DPDP Act",
+        "section": "12"
+      },
+      {
+        "id": 2096,
+        "act": "DPDP Rules",
+        "section": "8"
+      },
+      {
+        "id": 1925,
+        "act": "DPDP Act",
+        "section": "11"
+      },
+      {
+        "id": 1916,
+        "act": "DPDP Act",
+        "section": "2"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 1931,
+        "act": "DPDP Act",
+        "section": "17"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 2097,
+        "act": "DPDP Rules",
+        "section": "9"
+      },
+      {
+        "id": 2114,
+        "act": "DPDP Rules",
+        "section": "Schedule 3"
+      },
+      {
+        "id": 2118,
+        "act": "DPDP Rules",
+        "section": "Schedule 7"
+      }
+    ],
+    "raw_answers": [
+      "[\"P1\", \"P2\", \"P3\", \"P4\", \"P5\"]"
+    ],
+    "rendered_answers": [
+      "\"(1) A Data Principal shall have the right to correction, completion, updating and erasure of her personal data for the processing of which she has previously given consent, including consent as referred to in clause (a) of section 7, in accordance with any requirement or procedure under any law for the time being in force.\" [DPDP Act s.12]\n\n\"(2) A Data Fiduciary shall, upon receiving a request for correction, completion or updating from a Data Principal,—\" [DPDP Act s.12]\n\n\"(a) correct the inaccurate or misleading personal data;\" [DPDP Act s.12]\n\n\"(b) complete the incomplete personal data; and\" [DPDP Act s.12]\n\n\"(c) update the personal data.\" [DPDP Act s.12]"
+    ],
+    "citation_checks": [
+      {
+        "valid": true,
+        "errors": [],
+        "citations": [
+          {
+            "act_code": "DPDP Act",
+            "section_number": "12",
+            "title": "Right to correction and erasure of personal data",
+            "anchor_id": "sec-dpdp-act-12",
+            "label": "[DPDP Act s.12]"
+          }
+        ]
+      }
+    ],
+    "status": "answered",
+    "prompt_tokens": 2901,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": false,
+    "retrieval_weak": false,
+    "retries_used": 0,
+    "elapsed_seconds": 111.69,
+    "expected_status": "answered"
+  }
+]

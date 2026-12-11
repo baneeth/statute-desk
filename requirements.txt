@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn==0.34.0
+jinja2==3.1.6
+python-multipart==0.0.20
+pyyaml==6.0.3
+pymupdf==1.26.5
+sentence-transformers==6.3.0
+transformers==5.27.0
+huggingface-hub==2.7.0
+torch==2.15.0
+numpy==1.26.4
+openai==3.66.0
+httpx==0.28.1
+pytest==9.0.2
+itsdangerous==2.2.0
+beautifulsoup4==4.15.0

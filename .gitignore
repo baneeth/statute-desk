@@ -1,0 +1,15 @@
+config.yaml
+data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.runtime/
+output/
+tmp_*
+*.log
+*.source.json
+.venv-clean/
+models/
+wheelhouse/

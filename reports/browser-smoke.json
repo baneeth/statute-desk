@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Signed in with real session and CSRF flow",
+    "Browsed real corpus and pinned DPDP section 12",
+    "Printed research note with exact pinned text",
+    "Keyword search and mobile layout checked",
+    "Real BGE retrieval refused calibration bread question and saved refusal to a thread"
+  ],
+  "javascript_errors": []
+}

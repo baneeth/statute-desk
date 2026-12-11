@@ -1,0 +1,71 @@
+[
+  {
+    "id": "IN_08",
+    "model": "qwen2.5-legal",
+    "question": "How big can the fine get if a company fails to stop a data leak under the new privacy law?",
+    "retrieved": [
+      {
+        "id": 1959,
+        "act": "DPDP Act",
+        "section": "Schedule"
+      },
+      {
+        "id": 2054,
+        "act": "IT Act",
+        "section": "72"
+      },
+      {
+        "id": 1947,
+        "act": "DPDP Act",
+        "section": "33"
+      },
+      {
+        "id": 2008,
+        "act": "IT Act",
+        "section": "43A"
+      },
+      {
+        "id": 2095,
+        "act": "DPDP Rules",
+        "section": "7"
+      },
+      {
+        "id": 1922,
+        "act": "DPDP Act",
+        "section": "8"
+      },
+      {
+        "id": 2055,
+        "act": "IT Act",
+        "section": "72A"
+      },
+      {
+        "id": 1941,
+        "act": "DPDP Act",
+        "section": "27"
+      },
+      {
+        "id": 1923,
+        "act": "DPDP Act",
+        "section": "9"
+      },
+      {
+        "id": 1951,
+        "act": "DPDP Act",
+        "section": "37"
+      }
+    ],
+    "raw_answers": [
+      "NOT_SUPPORTED"
+    ],
+    "citation_checks": [],
+    "status": "refused",
+    "prompt_tokens": 2367,
+    "truncated": true,
+    "dpdp_schedule_in_prompt": true,
+    "retrieval_weak": false,
+    "reason": "NOT_SUPPORTED",
+    "elapsed_seconds": 66.94,
+    "expected_status": "answered"
+  }
+]

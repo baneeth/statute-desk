@@ -1,0 +1,69 @@
+{
+  "file": "statute-desk-1.0.0-demo.webm",
+  "elapsed_seconds": 390.0,
+  "question_elapsed_seconds": 54.92,
+  "scenes": [
+    {
+      "seconds": 0.03,
+      "caption": "Install, inspect sources, research, save a matter, print a note and measure the real model."
+    },
+    {
+      "seconds": 16.09,
+      "caption": "Saved output from the actual offline installation test. This is evidence playback, not a live installer."
+    },
+    {
+      "seconds": 51.16,
+      "caption": "Each installation creates its own account and session secret. There is no shipped default password."
+    },
+    {
+      "seconds": 66.42,
+      "caption": "The preloaded corpus contains both Acts and two official rule sets. Original sources remain available."
+    },
+    {
+      "seconds": 84.48,
+      "caption": "Browse the section tree, then inspect full text and source metadata before relying on a provision."
+    },
+    {
+      "seconds": 102.64,
+      "caption": "Research threads collect saved questions, source snapshots and pinned provisions for one matter."
+    },
+    {
+      "seconds": 114.72,
+      "caption": "A real local Qwen 7B request follows. CPU inference takes around two minutes here; no answer is prefilled."
+    },
+    {
+      "seconds": 174.66,
+      "caption": "The model selected retrieved passage IDs. The server rendered exact source text and validated its citations."
+    },
+    {
+      "seconds": 199.81,
+      "caption": "The Schedule preserves the breach and monetary limit together. Open the original PDF to check table formatting."
+    },
+    {
+      "seconds": 218.16,
+      "caption": "An unsupported question returns an honest refusal and the closest retrieved provisions."
+    },
+    {
+      "seconds": 236.2,
+      "caption": "The printable note contains the actual saved answer, exact cited text and pinned source snapshots."
+    },
+    {
+      "seconds": 259.28,
+      "caption": "All 40 held-out questions ran against the real model. Failures and service errors remain visible in the measured results."
+    },
+    {
+      "seconds": 298.47,
+      "caption": "Status shows model availability and latency. Source fidelity does not establish legal currency or complete legal analysis."
+    },
+    {
+      "seconds": 316.5,
+      "caption": "Review the cited bare text and current commencement/amendment status before using research in a matter."
+    }
+  ],
+  "installation_segment": "Recorded actual installation log, explicitly labeled evidence playback; live browser use follows.",
+  "audio": "No narration; on-screen captions.",
+  "mp4_file": "statute-desk-1.0.0-demo.mp4",
+  "mp4_bytes": 5549775,
+  "mp4_sha256": "f280502c50d0c85f22bf61ff141844d176ca52c79a30a570b707638cf0d62d3c",
+  "visual_review": "Frames across installation evidence, library, real question, thread, evaluation and final matter inspected; captions readable."
+}
