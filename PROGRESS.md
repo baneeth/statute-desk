@@ -91,3 +91,7 @@ Update this file after each meaningful checkpoint so future sessions distinguish
 ## GitHub publication requested
 
 User requested publication under arushiisingh123. Prepared a new local main-branch Git repository from the 126 audited release source files. Private configuration, research, runtime, model caches and wheelhouse remain excluded. No remote repository has been created and no push has occurred yet. Stored default GitHub credentials belong to baneeth; authentication as arushiisingh123 is required before creating the requested repository. Plan: source in statute-desk repository, packaged ZIPs/checksums and demo as release assets. Preserve other saved GitHub accounts.
+
+## GitHub destination corrected by user
+
+The user explicitly changed the destination to their baneeth account. The arushiisingh123 sign-in attempt was cancelled. Publish a new private statute-desk repository under baneeth using the existing authenticated credential, and attach sanitized ZIPs/checksums/demo as release assets. No private configuration or research is authorized for upload.
