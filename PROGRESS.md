@@ -87,3 +87,7 @@ Updated: 10 December 2026. Step 1 inspection complete; stopped for user review b
 4. Later brief requirements: rules corpus, upload support, evaluation screen/metrics, authentication, input validation, usage and latency logs, clean installation, README/CHANGELOG, twenty manual answer reviews, versioned release, clean-machine verification, and demo video. These remain pending and are not claimed complete.
 
 Update this file after each meaningful checkpoint so future sessions distinguish inspected implementation, test evidence, and unverified claims.
+
+## GitHub publication requested
+
+User requested publication under arushiisingh123. Prepared a new local main-branch Git repository from the 126 audited release source files. Private configuration, research, runtime, model caches and wheelhouse remain excluded. No remote repository has been created and no push has occurred yet. Stored default GitHub credentials belong to baneeth; authentication as arushiisingh123 is required before creating the requested repository. Plan: source in statute-desk repository, packaged ZIPs/checksums and demo as release assets. Preserve other saved GitHub accounts.
