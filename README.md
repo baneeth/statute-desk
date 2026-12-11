@@ -1,5 +1,7 @@
 # Statute Desk 1.0.0
 
+[Download release packages and the 6:30 demo](https://github.com/baneeth/statute-desk/releases/tag/v1.0.0). This repository is private; GitHub access is required.
+
 A private, cited research workspace for Indian technology and data protection legislation. Built with Python 3.11, FastAPI/Jinja2, SQLite FTS5, local BGE embeddings, and an OpenAI-compatible model endpoint.
 
 ## Install on Windows

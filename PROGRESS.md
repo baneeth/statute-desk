@@ -2,7 +2,7 @@
 
 ## Final local release checkpoint - 11 December 2026
 
-The complete local application, verification evidence, AI handoff documentation and demo are ready. The remaining external step is Google Drive upload/sharing: the connector is signed out and browser automation was unavailable. No upload, public sharing, portal message or email is claimed.
+The complete local application, verification evidence, AI handoff documentation and demo are ready. The user later declined Google Drive delivery and explicitly authorized GitHub publication under baneeth. The project is uploaded to the private repository https://github.com/baneeth/statute-desk with release artifacts at https://github.com/baneeth/statute-desk/releases/tag/v1.0.0. No public sharing, portal message or email is claimed.
 
 - Implemented library/search/full source downloads and uploads; private threads, answer/source snapshots, pins and printable notes; login/CSRF/ownership; evaluation screen and bundled measured results; logs/status/health; Windows setup and release tooling.
 - Corpus: 228 entries, 473 chunks, both Acts and two official MeitY rule sets. Original Act provenance and present legal currency are not independently authenticated; original PDFs and metadata remain available.
@@ -17,7 +17,7 @@ The complete local application, verification evidence, AI handoff documentation 
 - Source and Windows offline release ZIPs, SHA-256 files and archive audit reports are under output/. Packaging builds a fresh corpus-only seed. Audit verifies zero private user/research/log rows, no private configuration/runtime paths or known local secrets, documentation presence, and 40 completed evaluation records.
 - Day 3/4 historical reports retain their date scope. Day 5 records later verification, grounding fixes, documentation and delivery status. No human hours were invented.
 
-For future agents: read AGENTS.md and docs/README.md. Do not rerun expensive evaluations merely to recreate completed evidence. Check recorded source hashes before changing code. The next external action is delivery after Drive is reconnected; preserve all private local state.
+For future agents: read AGENTS.md and docs/README.md. Do not rerun expensive evaluations merely to recreate completed evidence. Check recorded source hashes before changing code. GitHub delivery is complete; preserve private visibility and all private local state. See reports/github-publication.json for verified assets.
 
 The remaining sections below preserve the original Step 1 findings as historical evidence; their missing-feature/environment statements describe that earlier checkpoint.
 
@@ -95,3 +95,7 @@ User requested publication under arushiisingh123. Prepared a new local main-bran
 ## GitHub destination corrected by user
 
 The user explicitly changed the destination to their baneeth account. The arushiisingh123 sign-in attempt was cancelled. Publish a new private statute-desk repository under baneeth using the existing authenticated credential, and attach sanitized ZIPs/checksums/demo as release assets. No private configuration or research is authorized for upload.
+
+## GitHub publication completed
+
+Uploaded the audited project to private baneeth/statute-desk, main branch. Release v1.0.0 contains source ZIP, Windows offline ZIP, audit reports, demo MP4 and accompanying SHA-256 files (eight assets). Server-reported sizes and available SHA-256 digests match local files. Credentials, config.yaml, private database/research, sessions and runtime caches remain excluded. Existing unrelated GitHub repositories/accounts were preserved. The earlier arushiisingh123 destination was superseded by the user.

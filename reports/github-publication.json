@@ -1,0 +1,115 @@
+{
+  "repository": "https://github.com/baneeth/statute-desk",
+  "private": true,
+  "release": "https://github.com/baneeth/statute-desk/releases/tag/v1.0.0",
+  "assets": [
+    {
+      "name": "statute-desk-1.0.0.zip",
+      "size": 5511755,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0.zip",
+      "id": 865210786
+    },
+    {
+      "name": "statute-desk-1.0.0.zip.sha256",
+      "size": 90,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0.zip.sha256",
+      "id": 865211003
+    },
+    {
+      "name": "statute-desk-1.0.0.audit.json",
+      "size": 467,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0.audit.json",
+      "id": 865211048
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.zip",
+      "size": 421307842,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0-windows-offline.zip",
+      "id": 865211098
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.zip.sha256",
+      "size": 106,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0-windows-offline.zip.sha256",
+      "id": 865225334
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.audit.json",
+      "size": 483,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0-windows-offline.audit.json",
+      "id": 865225428
+    },
+    {
+      "name": "statute-desk-1.0.0-demo.mp4",
+      "size": 5549775,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0-demo.mp4",
+      "id": 865225491
+    },
+    {
+      "name": "statute-desk-1.0.0-demo.mp4.sha256",
+      "size": 95,
+      "url": "https://github.com/baneeth/statute-desk/releases/download/v1.0.0/statute-desk-1.0.0-demo.mp4.sha256",
+      "id": 865225796
+    }
+  ],
+  "verified_at": "2026-12-11T17:36:53.781086+05:30",
+  "verification": [
+    {
+      "name": "statute-desk-1.0.0-demo.mp4",
+      "bytes": 5549775,
+      "server_digest": "sha256:f280502c50d0c85f22bf61ff141844d176ca52c79a30a570b707638cf0d62d3c",
+      "sha256": "f280502c50d0c85f22bf61ff141844d176ca52c79a30a570b707638cf0d62d3c",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0-demo.mp4.sha256",
+      "bytes": 95,
+      "server_digest": "sha256:b7260d9b961d020372cb32dc99a58a6b85e4a33501842d171d421378e43e67a6",
+      "sha256": "b7260d9b961d020372cb32dc99a58a6b85e4a33501842d171d421378e43e67a6",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.audit.json",
+      "bytes": 483,
+      "server_digest": "sha256:511333d97402c7d0ef56158d1dcaf06c9fcefd26940517a1569df7420fc32f5e",
+      "sha256": "511333d97402c7d0ef56158d1dcaf06c9fcefd26940517a1569df7420fc32f5e",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.zip",
+      "bytes": 421307842,
+      "server_digest": "sha256:6a3ddafa917cb99082c9e9f9445717079b998f8375ce325f106662c994bb993f",
+      "sha256": "6a3ddafa917cb99082c9e9f9445717079b998f8375ce325f106662c994bb993f",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0-windows-offline.zip.sha256",
+      "bytes": 106,
+      "server_digest": "sha256:38c9b8834eef0e70f51d63d918ac02d140192cec10719de3da6bb44f1157b41a",
+      "sha256": "38c9b8834eef0e70f51d63d918ac02d140192cec10719de3da6bb44f1157b41a",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0.audit.json",
+      "bytes": 467,
+      "server_digest": "sha256:d4b8d0b020b9b524e018bb89c95e51acacf9781d48c6902d0edcb894673fa48e",
+      "sha256": "d4b8d0b020b9b524e018bb89c95e51acacf9781d48c6902d0edcb894673fa48e",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0.zip",
+      "bytes": 5511755,
+      "server_digest": "sha256:73c4810e7f2564a21328ef7feccb75c0408d9dc4c2964ad2eb21337317f01e27",
+      "sha256": "73c4810e7f2564a21328ef7feccb75c0408d9dc4c2964ad2eb21337317f01e27",
+      "verified": true
+    },
+    {
+      "name": "statute-desk-1.0.0.zip.sha256",
+      "bytes": 90,
+      "server_digest": "sha256:cb61ac4946ee1521d79dd75e34b3cbabb7287ce3a8a2493e0e1823523e513b30",
+      "sha256": "cb61ac4946ee1521d79dd75e34b3cbabb7287ce3a8a2493e0e1823523e513b30",
+      "verified": true
+    }
+  ],
+  "private_state_excluded": true
+}
